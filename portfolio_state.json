@@ -423,7 +423,7 @@
       "direction": "SHORT",
       "score": 76,
       "entry_price": 0.979,
-      "current_price": 0.967,
+      "current_price": 0.971,
       "stop_loss": 1.017302,
       "tp1_price": 0.921547,
       "tp2_price": 0.856433,
@@ -443,8 +443,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.31,
-      "unrealized_pnl": 1.23
+      "unrealized_r": 0.21,
+      "unrealized_pnl": 0.82
     },
     {
       "opened_at": "29.11.2026 04:59",
@@ -455,7 +455,7 @@
       "direction": "SHORT",
       "score": 69,
       "entry_price": 0.9352,
-      "current_price": 0.942,
+      "current_price": 0.9471,
       "stop_loss": 0.953904,
       "tp1_price": 0.907144,
       "tp2_price": 0.875347,
@@ -475,8 +475,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.36,
-      "unrealized_pnl": -0.73
+      "unrealized_r": -0.64,
+      "unrealized_pnl": -1.27
     },
     {
       "opened_at": "29.11.2026 12:52",
@@ -487,7 +487,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 0.02537,
-      "current_price": 0.02564,
+      "current_price": 0.02589,
       "stop_loss": 0.024128,
       "tp1_price": 0.027232,
       "tp2_price": 0.029343,
@@ -507,8 +507,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.22,
-      "unrealized_pnl": 1.06
+      "unrealized_r": 0.42,
+      "unrealized_pnl": 2.05
     }
   ],
   "closed_trades": [
@@ -567,5 +567,5 @@
     "SCALPER|1H • Short Trend Takip|XRPUSDT": 1795921200000,
     "SCALPER|1H • Long Zirve Kırılımı|SENTUSDT": 1795950000000
   },
-  "last_scan": "29.11.2026 13:59"
+  "last_scan": "29.11.2026 14:43"
 }
