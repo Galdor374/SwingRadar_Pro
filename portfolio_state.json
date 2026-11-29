@@ -430,7 +430,7 @@
       "direction": "SHORT",
       "score": 69,
       "entry_price": 0.9352,
-      "current_price": 0.9434,
+      "current_price": 0.9317,
       "stop_loss": 0.953904,
       "tp1_price": 0.907144,
       "tp2_price": 0.875347,
@@ -450,8 +450,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.44,
-      "unrealized_pnl": -0.88
+      "unrealized_r": 0.19,
+      "unrealized_pnl": 0.37
     },
     {
       "opened_at": "29.11.2026 12:52",
@@ -462,7 +462,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 0.02537,
-      "current_price": 0.02485,
+      "current_price": 0.02453,
       "stop_loss": 0.024128,
       "tp1_price": 0.027232,
       "tp2_price": 0.029343,
@@ -482,8 +482,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.42,
-      "unrealized_pnl": -2.05
+      "unrealized_r": -0.68,
+      "unrealized_pnl": -3.31
     },
     {
       "opened_at": "29.11.2026 20:44",
@@ -494,7 +494,7 @@
       "direction": "SHORT",
       "score": 87,
       "entry_price": 92.75,
-      "current_price": 92.75,
+      "current_price": 90.55,
       "stop_loss": 95.045334,
       "tp1_price": 89.306999,
       "tp2_price": 85.404932,
@@ -513,9 +513,9 @@
         "cooldown_hours": 48,
         "close_stop": true
       },
-      "status_note": "YENİ AÇILDI",
-      "unrealized_r": 0.0,
-      "unrealized_pnl": 0.0
+      "status_note": "AÇIK",
+      "unrealized_r": 0.96,
+      "unrealized_pnl": 2.37
     }
   ],
   "closed_trades": [
@@ -593,5 +593,5 @@
     "SCALPER|1H • Long Zirve Kırılımı|SENTUSDT": 1795950000000,
     "SCALPER|1H • Short Trend Takip|AAVEUSDT": 1795978800000
   },
-  "last_scan": "29.11.2026 20:44"
+  "last_scan": "29.11.2026 21:41"
 }
