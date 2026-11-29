@@ -24,10 +24,10 @@
       "currency": "$",
       "initial": 10000.0,
       "alloc_pct": 0.01,
-      "equity": 9987.78,
+      "equity": 9988.86,
       "peak_equity": 10000.0,
       "max_dd_pct": 0.12,
-      "cum_r": -3.28,
+      "cum_r": -3.01,
       "curve": [
         {
           "date": "26.11.2026 19:46",
@@ -49,6 +49,13 @@
           "ret_pct": -0.12,
           "cum_r": -3.28,
           "dd_pct": 0.12
+        },
+        {
+          "date": "29.11.2026 15:39",
+          "equity": 9988.86,
+          "ret_pct": -0.11,
+          "cum_r": -3.01,
+          "dd_pct": 0.11
         }
       ]
     },
@@ -415,38 +422,6 @@
       "unrealized_pnl": 73.24
     },
     {
-      "opened_at": "27.11.2026 15:53",
-      "portfolio": "SCALPER",
-      "market": "CRYPTO",
-      "engine_name": "1H • Short Trend Takip",
-      "symbol": "GRAMUSDT",
-      "direction": "SHORT",
-      "score": 76,
-      "entry_price": 0.979,
-      "current_price": 0.971,
-      "stop_loss": 1.017302,
-      "tp1_price": 0.921547,
-      "tp2_price": 0.856433,
-      "pos_size": 99.97,
-      "qty": 102.114402,
-      "entry_bar_ts": 1795788000000,
-      "setup_tag": "H4_TEPE • Δ -14.3%",
-      "exit_rules": {
-        "mode": "SCALPER_PAKET_D",
-        "init_risk": 0.038302083642542395,
-        "tp1_r": 1.5,
-        "tp2_r": 3.2,
-        "tp1_weight": 0.35,
-        "cost_r": 0.03833995073753446,
-        "max_bars": 48,
-        "cooldown_hours": 48,
-        "close_stop": true
-      },
-      "status_note": "AÇIK",
-      "unrealized_r": 0.21,
-      "unrealized_pnl": 0.82
-    },
-    {
       "opened_at": "29.11.2026 04:59",
       "portfolio": "SCALPER",
       "market": "CRYPTO",
@@ -455,7 +430,7 @@
       "direction": "SHORT",
       "score": 69,
       "entry_price": 0.9352,
-      "current_price": 0.9471,
+      "current_price": 0.9461,
       "stop_loss": 0.953904,
       "tp1_price": 0.907144,
       "tp2_price": 0.875347,
@@ -475,8 +450,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.64,
-      "unrealized_pnl": -1.27
+      "unrealized_r": -0.58,
+      "unrealized_pnl": -1.16
     },
     {
       "opened_at": "29.11.2026 12:52",
@@ -487,7 +462,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 0.02537,
-      "current_price": 0.02589,
+      "current_price": 0.02555,
       "stop_loss": 0.024128,
       "tp1_price": 0.027232,
       "tp2_price": 0.029343,
@@ -507,8 +482,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.42,
-      "unrealized_pnl": 2.05
+      "unrealized_r": 0.14,
+      "unrealized_pnl": 0.71
     }
   ],
   "closed_trades": [
@@ -547,6 +522,24 @@
       "pnl_money": -9.09,
       "exit_reason": "ŞOK STOP (-2R)",
       "equity_after": 9987.78
+    },
+    {
+      "closed_at": "29.11.2026 15:39",
+      "opened_at": "27.11.2026 15:53",
+      "portfolio": "SCALPER",
+      "engine": "1H • Short Trend Takip",
+      "symbol": "GRAMUSDT",
+      "direction": "SHORT",
+      "score": 76,
+      "entry_price": 0.979,
+      "exit_price": 0.967,
+      "stop_loss": 1.017302,
+      "stop_pct": 3.91,
+      "pos_size": 99.97,
+      "r_val": 0.27,
+      "pnl_money": 1.08,
+      "exit_reason": "VADE SONU",
+      "equity_after": 9988.86
     }
   ],
   "cooldowns": {
@@ -567,5 +560,5 @@
     "SCALPER|1H • Short Trend Takip|XRPUSDT": 1795921200000,
     "SCALPER|1H • Long Zirve Kırılımı|SENTUSDT": 1795950000000
   },
-  "last_scan": "29.11.2026 14:43"
+  "last_scan": "29.11.2026 15:39"
 }
