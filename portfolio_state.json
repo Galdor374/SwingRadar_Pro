@@ -423,7 +423,7 @@
       "direction": "SHORT",
       "score": 76,
       "entry_price": 0.979,
-      "current_price": 0.942,
+      "current_price": 0.947,
       "stop_loss": 1.017302,
       "tp1_price": 0.921547,
       "tp2_price": 0.856433,
@@ -443,8 +443,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.97,
-      "unrealized_pnl": 3.78
+      "unrealized_r": 0.84,
+      "unrealized_pnl": 3.27
     },
     {
       "opened_at": "29.11.2026 04:59",
@@ -455,7 +455,7 @@
       "direction": "SHORT",
       "score": 69,
       "entry_price": 0.9352,
-      "current_price": 0.9251,
+      "current_price": 0.9236,
       "stop_loss": 0.953904,
       "tp1_price": 0.907144,
       "tp2_price": 0.875347,
@@ -475,8 +475,40 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.54,
-      "unrealized_pnl": 1.08
+      "unrealized_r": 0.62,
+      "unrealized_pnl": 1.24
+    },
+    {
+      "opened_at": "29.11.2026 12:52",
+      "portfolio": "SCALPER",
+      "market": "CRYPTO",
+      "engine_name": "1H • Long Zirve Kırılımı",
+      "symbol": "SENTUSDT",
+      "direction": "LONG",
+      "score": 70,
+      "entry_price": 0.02537,
+      "current_price": 0.02537,
+      "stop_loss": 0.024128,
+      "tp1_price": 0.027232,
+      "tp2_price": 0.029343,
+      "pos_size": 99.88,
+      "qty": 3936.933386,
+      "entry_bar_ts": 1795950000000,
+      "setup_tag": "D90 • Δ +1.9%",
+      "exit_rules": {
+        "mode": "SCALPER_PAKET_D",
+        "init_risk": 0.0012416034418461681,
+        "tp1_r": 1.5,
+        "tp2_r": 3.2,
+        "tp1_weight": 0.35,
+        "cost_r": 0.03064988281879693,
+        "max_bars": 48,
+        "cooldown_hours": 48,
+        "close_stop": true
+      },
+      "status_note": "YENİ AÇILDI",
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
     }
   ],
   "closed_trades": [
@@ -532,7 +564,8 @@
     "BIST|Spot Long Dipten Topla|TCELL": 1795761000000,
     "SCALPER|1H • Short Trend Takip|GRAMUSDT": 1795788000000,
     "SCALPER|1H • Short Trend Takip|KAVAUSDT": 1795795200000,
-    "SCALPER|1H • Short Trend Takip|XRPUSDT": 1795921200000
+    "SCALPER|1H • Short Trend Takip|XRPUSDT": 1795921200000,
+    "SCALPER|1H • Long Zirve Kırılımı|SENTUSDT": 1795950000000
   },
-  "last_scan": "29.11.2026 11:45"
+  "last_scan": "29.11.2026 12:52"
 }
