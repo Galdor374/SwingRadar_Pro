@@ -24,10 +24,10 @@
       "currency": "$",
       "initial": 10000.0,
       "alloc_pct": 0.01,
-      "equity": 9988.86,
+      "equity": 9982.88,
       "peak_equity": 10000.0,
-      "max_dd_pct": 0.12,
-      "cum_r": -3.01,
+      "max_dd_pct": 0.17,
+      "cum_r": -4.23,
       "curve": [
         {
           "date": "26.11.2026 19:46",
@@ -56,6 +56,13 @@
           "ret_pct": -0.11,
           "cum_r": -3.01,
           "dd_pct": 0.11
+        },
+        {
+          "date": "30.11.2026 00:56",
+          "equity": 9982.88,
+          "ret_pct": -0.17,
+          "cum_r": -4.23,
+          "dd_pct": 0.17
         }
       ]
     },
@@ -430,7 +437,7 @@
       "direction": "SHORT",
       "score": 69,
       "entry_price": 0.9352,
-      "current_price": 0.9361,
+      "current_price": 0.939,
       "stop_loss": 0.953904,
       "tp1_price": 0.907144,
       "tp2_price": 0.875347,
@@ -450,40 +457,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.05,
-      "unrealized_pnl": -0.1
-    },
-    {
-      "opened_at": "29.11.2026 12:52",
-      "portfolio": "SCALPER",
-      "market": "CRYPTO",
-      "engine_name": "1H • Long Zirve Kırılımı",
-      "symbol": "SENTUSDT",
-      "direction": "LONG",
-      "score": 70,
-      "entry_price": 0.02537,
-      "current_price": 0.024,
-      "stop_loss": 0.024128,
-      "tp1_price": 0.027232,
-      "tp2_price": 0.029343,
-      "pos_size": 99.88,
-      "qty": 3936.933386,
-      "entry_bar_ts": 1795950000000,
-      "setup_tag": "D90 • Δ +1.9%",
-      "exit_rules": {
-        "mode": "SCALPER_PAKET_D",
-        "init_risk": 0.0012416034418461681,
-        "tp1_r": 1.5,
-        "tp2_r": 3.2,
-        "tp1_weight": 0.35,
-        "cost_r": 0.03064988281879693,
-        "max_bars": 48,
-        "cooldown_hours": 48,
-        "close_stop": true
-      },
-      "status_note": "AÇIK",
-      "unrealized_r": -1.1,
-      "unrealized_pnl": -5.4
+      "unrealized_r": -0.2,
+      "unrealized_pnl": -0.41
     },
     {
       "opened_at": "29.11.2026 20:44",
@@ -494,7 +469,7 @@
       "direction": "SHORT",
       "score": 87,
       "entry_price": 92.75,
-      "current_price": 91.1,
+      "current_price": 91.46,
       "stop_loss": 95.045334,
       "tp1_price": 89.306999,
       "tp2_price": 85.404932,
@@ -514,8 +489,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.72,
-      "unrealized_pnl": 1.78
+      "unrealized_r": 0.56,
+      "unrealized_pnl": 1.39
     }
   ],
   "closed_trades": [
@@ -572,6 +547,24 @@
       "pnl_money": 1.08,
       "exit_reason": "VADE SONU",
       "equity_after": 9988.86
+    },
+    {
+      "closed_at": "30.11.2026 00:56",
+      "opened_at": "29.11.2026 12:52",
+      "portfolio": "SCALPER",
+      "engine": "1H • Long Zirve Kırılımı",
+      "symbol": "SENTUSDT",
+      "direction": "LONG",
+      "score": 70,
+      "entry_price": 0.02537,
+      "exit_price": 0.02389,
+      "stop_loss": 0.024128,
+      "stop_pct": 4.9,
+      "pos_size": 99.88,
+      "r_val": -1.22,
+      "pnl_money": -5.98,
+      "exit_reason": "KAPANIŞ STOPU",
+      "equity_after": 9982.88
     }
   ],
   "cooldowns": {
@@ -593,5 +586,5 @@
     "SCALPER|1H • Long Zirve Kırılımı|SENTUSDT": 1795950000000,
     "SCALPER|1H • Short Trend Takip|AAVEUSDT": 1795978800000
   },
-  "last_scan": "29.11.2026 23:40"
+  "last_scan": "30.11.2026 00:56"
 }
