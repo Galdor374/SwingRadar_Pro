@@ -24,10 +24,10 @@
       "currency": "$",
       "initial": 10000.0,
       "alloc_pct": 0.01,
-      "equity": 9980.79,
+      "equity": 9975.82,
       "peak_equity": 10000.0,
-      "max_dd_pct": 0.19,
-      "cum_r": -5.11,
+      "max_dd_pct": 0.24,
+      "cum_r": -7.6,
       "curve": [
         {
           "date": "26.11.2026 19:46",
@@ -77,6 +77,20 @@
           "ret_pct": -0.19,
           "cum_r": -5.11,
           "dd_pct": 0.19
+        },
+        {
+          "date": "01.12.2026 06:06",
+          "equity": 9978.31,
+          "ret_pct": -0.22,
+          "cum_r": -6.35,
+          "dd_pct": 0.22
+        },
+        {
+          "date": "01.12.2026 06:06",
+          "equity": 9975.82,
+          "ret_pct": -0.24,
+          "cum_r": -7.6,
+          "dd_pct": 0.24
         }
       ]
     },
@@ -443,38 +457,6 @@
       "unrealized_pnl": 73.24
     },
     {
-      "opened_at": "29.11.2026 04:59",
-      "portfolio": "SCALPER",
-      "market": "CRYPTO",
-      "engine_name": "1H • Short Trend Takip",
-      "symbol": "XRPUSDT",
-      "direction": "SHORT",
-      "score": 69,
-      "entry_price": 0.9352,
-      "current_price": 0.9556,
-      "stop_loss": 0.953904,
-      "tp1_price": 0.907144,
-      "tp2_price": 0.875347,
-      "pos_size": 99.88,
-      "qty": 106.800684,
-      "entry_bar_ts": 1795921200000,
-      "setup_tag": "H4_TEPE • Δ -13.0%",
-      "exit_rules": {
-        "mode": "SCALPER_PAKET_D",
-        "init_risk": 0.018704000000000054,
-        "tp1_r": 1.5,
-        "tp2_r": 3.2,
-        "tp1_weight": 0.35,
-        "cost_r": 0.07499999999999979,
-        "max_bars": 48,
-        "cooldown_hours": 48,
-        "close_stop": true
-      },
-      "status_note": "AÇIK",
-      "unrealized_r": -1.09,
-      "unrealized_pnl": -2.18
-    },
-    {
       "opened_at": "30.11.2026 07:22",
       "portfolio": "BIST",
       "market": "BIST",
@@ -545,7 +527,7 @@
       "direction": "LONG",
       "score": 62,
       "entry_price": 128.82,
-      "current_price": 133.88,
+      "current_price": 131.57,
       "stop_loss": 125.591561,
       "tp1_price": 133.662658,
       "tp2_price": 139.151004,
@@ -565,8 +547,8 @@
         "close_stop": true
       },
       "status_note": "TP1 ALINDI • AÇIK",
-      "unrealized_r": 1.54,
-      "unrealized_pnl": 3.86
+      "unrealized_r": 1.08,
+      "unrealized_pnl": 2.7
     },
     {
       "opened_at": "30.11.2026 18:58",
@@ -577,7 +559,7 @@
       "direction": "LONG",
       "score": 78,
       "entry_price": 0.4698,
-      "current_price": 0.4897,
+      "current_price": 0.4846,
       "stop_loss": 0.460596,
       "tp1_price": 0.483606,
       "tp2_price": 0.499253,
@@ -597,40 +579,8 @@
         "close_stop": true
       },
       "status_note": "TP1 ALINDI • AÇIK",
-      "unrealized_r": 1.93,
-      "unrealized_pnl": 3.78
-    },
-    {
-      "opened_at": "01.12.2026 01:22",
-      "portfolio": "SCALPER",
-      "market": "CRYPTO",
-      "engine_name": "1H • Short Trend Takip",
-      "symbol": "XLMUSDT",
-      "direction": "SHORT",
-      "score": 76,
-      "entry_price": 0.1236,
-      "current_price": 0.1264,
-      "stop_loss": 0.126072,
-      "tp1_price": 0.119892,
-      "tp2_price": 0.11569,
-      "pos_size": 99.81,
-      "qty": 807.524272,
-      "entry_bar_ts": 1796083200000,
-      "setup_tag": "H4_TEPE • Δ -4.2%",
-      "exit_rules": {
-        "mode": "SCALPER_PAKET_D",
-        "init_risk": 0.002471999999999988,
-        "tp1_r": 1.5,
-        "tp2_r": 3.2,
-        "tp1_weight": 0.35,
-        "cost_r": 0.07500000000000036,
-        "max_bars": 48,
-        "cooldown_hours": 48,
-        "close_stop": true
-      },
-      "status_note": "AÇIK",
-      "unrealized_r": -1.13,
-      "unrealized_pnl": -2.26
+      "unrealized_r": 1.57,
+      "unrealized_pnl": 3.07
     }
   ],
   "closed_trades": [
@@ -741,6 +691,42 @@
       "pnl_money": -3.35,
       "exit_reason": "KAPANIŞ STOPU",
       "equity_after": 9980.79
+    },
+    {
+      "closed_at": "01.12.2026 06:06",
+      "opened_at": "29.11.2026 04:59",
+      "portfolio": "SCALPER",
+      "engine": "1H • Short Trend Takip",
+      "symbol": "XRPUSDT",
+      "direction": "SHORT",
+      "score": 69,
+      "entry_price": 0.9352,
+      "exit_price": 0.957,
+      "stop_loss": 0.953904,
+      "stop_pct": 2.0,
+      "pos_size": 99.88,
+      "r_val": -1.24,
+      "pnl_money": -2.48,
+      "exit_reason": "KAPANIŞ STOPU",
+      "equity_after": 9978.31
+    },
+    {
+      "closed_at": "01.12.2026 06:06",
+      "opened_at": "01.12.2026 01:22",
+      "portfolio": "SCALPER",
+      "engine": "1H • Short Trend Takip",
+      "symbol": "XLMUSDT",
+      "direction": "SHORT",
+      "score": 76,
+      "entry_price": 0.1236,
+      "exit_price": 0.1265,
+      "stop_loss": 0.126072,
+      "stop_pct": 2.0,
+      "pos_size": 99.81,
+      "r_val": -1.25,
+      "pnl_money": -2.49,
+      "exit_reason": "KAPANIŞ STOPU",
+      "equity_after": 9975.82
     }
   ],
   "cooldowns": {
@@ -768,5 +754,5 @@
     "SCALPER|1H • Long Dipten Dönüş|ASTERUSDT": 1796058000000,
     "SCALPER|1H • Short Trend Takip|XLMUSDT": 1796083200000
   },
-  "last_scan": "01.12.2026 03:51"
+  "last_scan": "01.12.2026 06:06"
 }
