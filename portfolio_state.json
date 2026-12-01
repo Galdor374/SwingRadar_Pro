@@ -451,7 +451,7 @@
       "direction": "SHORT",
       "score": 69,
       "entry_price": 0.9352,
-      "current_price": 0.9375,
+      "current_price": 0.9556,
       "stop_loss": 0.953904,
       "tp1_price": 0.907144,
       "tp2_price": 0.875347,
@@ -471,8 +471,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.12,
-      "unrealized_pnl": -0.25
+      "unrealized_r": -1.09,
+      "unrealized_pnl": -2.18
     },
     {
       "opened_at": "30.11.2026 07:22",
@@ -545,7 +545,7 @@
       "direction": "LONG",
       "score": 62,
       "entry_price": 128.82,
-      "current_price": 132.79,
+      "current_price": 133.88,
       "stop_loss": 125.591561,
       "tp1_price": 133.662658,
       "tp2_price": 139.151004,
@@ -564,9 +564,9 @@
         "cooldown_hours": 48,
         "close_stop": true
       },
-      "status_note": "AÇIK",
-      "unrealized_r": 1.23,
-      "unrealized_pnl": 3.08
+      "status_note": "TP1 ALINDI • AÇIK",
+      "unrealized_r": 1.54,
+      "unrealized_pnl": 3.86
     },
     {
       "opened_at": "30.11.2026 18:58",
@@ -577,7 +577,7 @@
       "direction": "LONG",
       "score": 78,
       "entry_price": 0.4698,
-      "current_price": 0.4803,
+      "current_price": 0.4897,
       "stop_loss": 0.460596,
       "tp1_price": 0.483606,
       "tp2_price": 0.499253,
@@ -596,9 +596,9 @@
         "cooldown_hours": 48,
         "close_stop": true
       },
-      "status_note": "AÇIK",
-      "unrealized_r": 1.14,
-      "unrealized_pnl": 2.23
+      "status_note": "TP1 ALINDI • AÇIK",
+      "unrealized_r": 1.93,
+      "unrealized_pnl": 3.78
     },
     {
       "opened_at": "01.12.2026 01:22",
@@ -609,7 +609,7 @@
       "direction": "SHORT",
       "score": 76,
       "entry_price": 0.1236,
-      "current_price": 0.1236,
+      "current_price": 0.1264,
       "stop_loss": 0.126072,
       "tp1_price": 0.119892,
       "tp2_price": 0.11569,
@@ -628,9 +628,9 @@
         "cooldown_hours": 48,
         "close_stop": true
       },
-      "status_note": "YENİ AÇILDI",
-      "unrealized_r": 0.0,
-      "unrealized_pnl": 0.0
+      "status_note": "AÇIK",
+      "unrealized_r": -1.13,
+      "unrealized_pnl": -2.26
     }
   ],
   "closed_trades": [
@@ -768,5 +768,5 @@
     "SCALPER|1H • Long Dipten Dönüş|ASTERUSDT": 1796058000000,
     "SCALPER|1H • Short Trend Takip|XLMUSDT": 1796083200000
   },
-  "last_scan": "01.12.2026 01:22"
+  "last_scan": "01.12.2026 03:51"
 }
