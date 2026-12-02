@@ -698,7 +698,7 @@
       "direction": "SHORT",
       "score": 76,
       "entry_price": 84.04,
-      "current_price": 84.04,
+      "current_price": 83.97,
       "stop_loss": 86.450168,
       "tp1_price": 80.424748,
       "tp2_price": 76.327463,
@@ -717,9 +717,9 @@
         "cooldown_hours": 48,
         "close_stop": true
       },
-      "status_note": "YENİ AÇILDI",
-      "unrealized_r": 0.0,
-      "unrealized_pnl": 0.0
+      "status_note": "AÇIK",
+      "unrealized_r": 0.03,
+      "unrealized_pnl": 0.08
     }
   ],
   "closed_trades": [
@@ -935,5 +935,5 @@
     "BIST|Short VİOP Dip Kırılımı|TOASO": 1796193000000,
     "SCALPER|1H • Short Trend Takip|MSTRBUSDT": 1796230800000
   },
-  "last_scan": "02.12.2026 18:50"
+  "last_scan": "02.12.2026 20:58"
 }
