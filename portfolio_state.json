@@ -24,10 +24,10 @@
       "currency": "$",
       "initial": 10000.0,
       "alloc_pct": 0.01,
-      "equity": 9970.5,
+      "equity": 9973.5,
       "peak_equity": 10000.0,
       "max_dd_pct": 0.29,
-      "cum_r": -8.66,
+      "cum_r": -7.46,
       "curve": [
         {
           "date": "26.11.2026 19:46",
@@ -98,6 +98,13 @@
           "ret_pct": -0.29,
           "cum_r": -8.66,
           "dd_pct": 0.29
+        },
+        {
+          "date": "02.12.2026 18:50",
+          "equity": 9973.5,
+          "ret_pct": -0.27,
+          "cum_r": -7.46,
+          "dd_pct": 0.27
         }
       ]
     },
@@ -526,38 +533,6 @@
       "unrealized_pnl": -60.35
     },
     {
-      "opened_at": "30.11.2026 17:59",
-      "portfolio": "SCALPER",
-      "market": "CRYPTO",
-      "engine_name": "1H • Long Dipten Dönüş",
-      "symbol": "SKHYBUSDT",
-      "direction": "LONG",
-      "score": 62,
-      "entry_price": 128.82,
-      "current_price": 133.35,
-      "stop_loss": 125.591561,
-      "tp1_price": 133.662658,
-      "tp2_price": 139.151004,
-      "pos_size": 99.83,
-      "qty": 0.774957,
-      "entry_bar_ts": 1796054400000,
-      "setup_tag": "R8 D60 • Δ +24.1%",
-      "exit_rules": {
-        "mode": "SCALPER_PAKET_D",
-        "init_risk": 3.2284386243958068,
-        "tp1_r": 1.5,
-        "tp2_r": 3.2,
-        "tp1_weight": 0.35,
-        "cost_r": 0.059852461973367216,
-        "max_bars": 48,
-        "cooldown_hours": 48,
-        "close_stop": true
-      },
-      "status_note": "TP1 ALINDI • AÇIK",
-      "unrealized_r": 1.44,
-      "unrealized_pnl": 3.6
-    },
-    {
       "opened_at": "30.11.2026 18:58",
       "portfolio": "SCALPER",
       "market": "CRYPTO",
@@ -713,6 +688,38 @@
       "status_note": "AÇIK",
       "unrealized_r": -0.23,
       "unrealized_pnl": -126.58
+    },
+    {
+      "opened_at": "02.12.2026 18:50",
+      "portfolio": "SCALPER",
+      "market": "CRYPTO",
+      "engine_name": "1H • Short Trend Takip",
+      "symbol": "MSTRBUSDT",
+      "direction": "SHORT",
+      "score": 76,
+      "entry_price": 84.04,
+      "current_price": 84.04,
+      "stop_loss": 86.450168,
+      "tp1_price": 80.424748,
+      "tp2_price": 76.327463,
+      "pos_size": 99.73,
+      "qty": 1.186697,
+      "entry_bar_ts": 1796230800000,
+      "setup_tag": "H4_TEPE • Δ -22.1%",
+      "exit_rules": {
+        "mode": "SCALPER_PAKET_D",
+        "init_risk": 2.4101678350527465,
+        "tp1_r": 1.5,
+        "tp2_r": 3.2,
+        "tp1_weight": 0.35,
+        "cost_r": 0.05230341147476196,
+        "max_bars": 48,
+        "cooldown_hours": 48,
+        "close_stop": true
+      },
+      "status_note": "YENİ AÇILDI",
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
     }
   ],
   "closed_trades": [
@@ -877,6 +884,24 @@
       "pnl_money": -5.32,
       "exit_reason": "KAPANIŞ STOPU",
       "equity_after": 9970.5
+    },
+    {
+      "closed_at": "02.12.2026 18:50",
+      "opened_at": "30.11.2026 17:59",
+      "portfolio": "SCALPER",
+      "engine": "1H • Long Dipten Dönüş",
+      "symbol": "SKHYBUSDT",
+      "direction": "LONG",
+      "score": 62,
+      "entry_price": 128.82,
+      "exit_price": 132.46,
+      "stop_loss": 125.591561,
+      "stop_pct": 2.51,
+      "pos_size": 99.83,
+      "r_val": 1.2,
+      "pnl_money": 3.0,
+      "exit_reason": "VADE SONU",
+      "equity_after": 9973.5
     }
   ],
   "cooldowns": {
@@ -907,7 +932,8 @@
     "SCALPER|1H • Short Trend Takip|PORTALUSDT": 1796137200000,
     "BIST|Spot Long Dipten Topla|MGROS": 1796193000000,
     "BIST|Spot Long Dipten Topla|ISCTR": 1796193000000,
-    "BIST|Short VİOP Dip Kırılımı|TOASO": 1796193000000
+    "BIST|Short VİOP Dip Kırılımı|TOASO": 1796193000000,
+    "SCALPER|1H • Short Trend Takip|MSTRBUSDT": 1796230800000
   },
-  "last_scan": "02.12.2026 16:11"
+  "last_scan": "02.12.2026 18:50"
 }
