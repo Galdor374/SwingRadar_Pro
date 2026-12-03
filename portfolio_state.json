@@ -673,7 +673,7 @@
       "direction": "SHORT",
       "score": 76,
       "entry_price": 84.04,
-      "current_price": 83.89,
+      "current_price": 78.49,
       "stop_loss": 86.450168,
       "tp1_price": 80.424748,
       "tp2_price": 76.327463,
@@ -692,9 +692,9 @@
         "cooldown_hours": 48,
         "close_stop": true
       },
-      "status_note": "AÇIK",
-      "unrealized_r": 0.06,
-      "unrealized_pnl": 0.18
+      "status_note": "TP1 ALINDI • AÇIK",
+      "unrealized_r": 2.02,
+      "unrealized_pnl": 5.78
     }
   ],
   "closed_trades": [
@@ -928,5 +928,5 @@
     "BIST|Short VİOP Dip Kırılımı|TOASO": 1796193000000,
     "SCALPER|1H • Short Trend Takip|MSTRBUSDT": 1796230800000
   },
-  "last_scan": "03.12.2026 03:30"
+  "last_scan": "03.12.2026 06:12"
 }
