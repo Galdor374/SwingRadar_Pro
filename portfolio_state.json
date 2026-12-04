@@ -753,7 +753,7 @@
       "direction": "SHORT",
       "score": 96,
       "entry_price": 0.1182,
-      "current_price": 0.1182,
+      "current_price": 0.1168,
       "stop_loss": 0.122874,
       "tp1_price": 0.113472,
       "tp2_price": 0.10638,
@@ -772,9 +772,9 @@
         "cooldown_hours": 48,
         "close_stop": true
       },
-      "status_note": "YENİ AÇILDI",
-      "unrealized_r": 0.0,
-      "unrealized_pnl": 0.0
+      "status_note": "AÇIK",
+      "unrealized_r": 0.3,
+      "unrealized_pnl": 1.18
     },
     {
       "opened_at": "04.12.2026 03:37",
@@ -785,7 +785,7 @@
       "direction": "SHORT",
       "score": 76,
       "entry_price": 8.575,
-      "current_price": 8.575,
+      "current_price": 8.519,
       "stop_loss": 8.818817,
       "tp1_price": 8.209275,
       "tp2_price": 7.794786,
@@ -804,9 +804,9 @@
         "cooldown_hours": 48,
         "close_stop": true
       },
-      "status_note": "YENİ AÇILDI",
-      "unrealized_r": 0.0,
-      "unrealized_pnl": 0.0
+      "status_note": "AÇIK",
+      "unrealized_r": 0.23,
+      "unrealized_pnl": 0.65
     },
     {
       "opened_at": "04.12.2026 03:37",
@@ -817,7 +817,7 @@
       "direction": "SHORT",
       "score": 69,
       "entry_price": 0.1182,
-      "current_price": 0.1182,
+      "current_price": 0.1168,
       "stop_loss": 0.122661,
       "tp1_price": 0.111509,
       "tp2_price": 0.103926,
@@ -836,9 +836,9 @@
         "cooldown_hours": 48,
         "close_stop": true
       },
-      "status_note": "YENİ AÇILDI",
-      "unrealized_r": 0.0,
-      "unrealized_pnl": 0.0
+      "status_note": "AÇIK",
+      "unrealized_r": 0.31,
+      "unrealized_pnl": 1.18
     }
   ],
   "closed_trades": [
@@ -1114,5 +1114,5 @@
     "SCALPER|1H • Short Trend Takip|LINKUSDT": 1796349600000,
     "SCALPER|1H • Short Trend Takip|FETUSDT": 1796349600000
   },
-  "last_scan": "04.12.2026 03:37"
+  "last_scan": "04.12.2026 05:04"
 }
