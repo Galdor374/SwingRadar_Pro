@@ -710,6 +710,39 @@
       "status_note": "AÇIK",
       "unrealized_r": -0.72,
       "unrealized_pnl": -206.83
+    },
+    {
+      "opened_at": "04.12.2026 02:01",
+      "portfolio": "SWING",
+      "market": "CRYPTO",
+      "engine_name": "Kripto Swing (✅ 1D Kapanış)",
+      "symbol": "SXTUSDT",
+      "direction": "LONG",
+      "score": 60,
+      "entry_price": 0.0093,
+      "current_price": 0.0093,
+      "stop_loss": 0.00823,
+      "tp1_price": 0.011225,
+      "tp2_price": 0.013043,
+      "pos_size": 500.0,
+      "qty": 53763.44086,
+      "entry_bar_ts": 1796256000000,
+      "setup_tag": "✅ 1D Kapanış • MA Sıkışma Patlaması",
+      "exit_rules": {
+        "mode": "SWING_V25_45G",
+        "init_risk": 0.0010695,
+        "tp1_r": 1.8,
+        "tp2_r": 3.5,
+        "tp1_weight": 0.35,
+        "cost_r": 0.013043478260869565,
+        "max_bars": 270,
+        "dead_bars": 72,
+        "cooldown_hours": 120,
+        "close_stop": false
+      },
+      "status_note": "YENİ AÇILDI",
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
     }
   ],
   "closed_trades": [
@@ -979,7 +1012,8 @@
     "BIST|Short VİOP Dip Kırılımı|TOASO": 1796193000000,
     "SCALPER|1H • Short Trend Takip|MSTRBUSDT": 1796230800000,
     "BIST|Short VİOP Trend|GARAN": 1796279400000,
-    "BIST|Short VİOP Dip Kırılımı|ENKAI": 1796279400000
+    "BIST|Short VİOP Dip Kırılımı|ENKAI": 1796279400000,
+    "SWING|Kripto Swing (✅ 1D Kapanış)|SXTUSDT": 1796256000000
   },
-  "last_scan": "03.12.2026 23:38"
+  "last_scan": "04.12.2026 02:01"
 }
