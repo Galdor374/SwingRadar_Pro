@@ -134,10 +134,10 @@
       "currency": "$",
       "initial": 10000.0,
       "alloc_pct": 0.05,
-      "equity": 10000.0,
+      "equity": 9957.21,
       "peak_equity": 10000.0,
-      "max_dd_pct": 0.0,
-      "cum_r": 0.0,
+      "max_dd_pct": 0.43,
+      "cum_r": -1.02,
       "curve": [
         {
           "date": "26.11.2026 19:46",
@@ -145,6 +145,13 @@
           "ret_pct": 0.0,
           "cum_r": 0.0,
           "dd_pct": 0.0
+        },
+        {
+          "date": "04.12.2026 16:54",
+          "equity": 9957.21,
+          "ret_pct": -0.43,
+          "cum_r": -1.02,
+          "dd_pct": 0.43
         }
       ]
     }
@@ -753,7 +760,7 @@
       "direction": "SHORT",
       "score": 96,
       "entry_price": 0.1182,
-      "current_price": 0.116,
+      "current_price": 0.115,
       "stop_loss": 0.122874,
       "tp1_price": 0.113472,
       "tp2_price": 0.10638,
@@ -773,8 +780,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.47,
-      "unrealized_pnl": 1.86
+      "unrealized_r": 0.68,
+      "unrealized_pnl": 2.7
     },
     {
       "opened_at": "04.12.2026 03:37",
@@ -785,7 +792,7 @@
       "direction": "SHORT",
       "score": 76,
       "entry_price": 8.575,
-      "current_price": 8.351,
+      "current_price": 8.354,
       "stop_loss": 8.818817,
       "tp1_price": 8.209275,
       "tp2_price": 7.794786,
@@ -805,8 +812,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.92,
-      "unrealized_pnl": 2.61
+      "unrealized_r": 0.91,
+      "unrealized_pnl": 2.57
     },
     {
       "opened_at": "04.12.2026 03:37",
@@ -817,7 +824,7 @@
       "direction": "SHORT",
       "score": 69,
       "entry_price": 0.1182,
-      "current_price": 0.116,
+      "current_price": 0.115,
       "stop_loss": 0.122661,
       "tp1_price": 0.111509,
       "tp2_price": 0.103926,
@@ -837,8 +844,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.49,
-      "unrealized_pnl": 1.86
+      "unrealized_r": 0.72,
+      "unrealized_pnl": 2.7
     },
     {
       "opened_at": "04.12.2026 06:02",
@@ -849,7 +856,7 @@
       "direction": "SHORT",
       "score": 96,
       "entry_price": 0.6337,
-      "current_price": 0.6202,
+      "current_price": 0.6219,
       "stop_loss": 0.655734,
       "tp1_price": 0.608361,
       "tp2_price": 0.576412,
@@ -869,8 +876,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.61,
-      "unrealized_pnl": 2.13
+      "unrealized_r": 0.54,
+      "unrealized_pnl": 1.86
     },
     {
       "opened_at": "04.12.2026 09:00",
@@ -881,7 +888,7 @@
       "direction": "SHORT",
       "score": 96,
       "entry_price": 198.5,
-      "current_price": 196.9,
+      "current_price": 197.0,
       "stop_loss": 204.608097,
       "tp1_price": 191.475688,
       "tp2_price": 182.618947,
@@ -901,8 +908,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.26,
-      "unrealized_pnl": 0.8
+      "unrealized_r": 0.25,
+      "unrealized_pnl": 0.75
     },
     {
       "opened_at": "04.12.2026 10:02",
@@ -913,7 +920,7 @@
       "direction": "SHORT",
       "score": 100,
       "entry_price": 0.2921,
-      "current_price": 0.2892,
+      "current_price": 0.2893,
       "stop_loss": 0.304077,
       "tp1_price": 0.280416,
       "tp2_price": 0.26289,
@@ -933,41 +940,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.24,
-      "unrealized_pnl": 0.99
-    },
-    {
-      "opened_at": "04.12.2026 11:57",
-      "portfolio": "SWING",
-      "market": "CRYPTO",
-      "engine_name": "Kripto Swing (✅ 1D Kapanış)",
-      "symbol": "AVGOBUSDT",
-      "direction": "LONG",
-      "score": 63,
-      "entry_price": 343.9,
-      "current_price": 315.73,
-      "stop_loss": 314.984443,
-      "tp1_price": 395.948002,
-      "tp2_price": 445.104448,
-      "pos_size": 500.0,
-      "qty": 1.453911,
-      "entry_bar_ts": 1796256000000,
-      "setup_tag": "✅ 1D Kapanış • MA Sıkışma Patlaması",
-      "exit_rules": {
-        "mode": "SWING_V25_45G",
-        "init_risk": 28.91555653547085,
-        "tp1_r": 1.8,
-        "tp2_r": 3.5,
-        "tp1_weight": 0.35,
-        "cost_r": 0.017839877969051173,
-        "max_bars": 270,
-        "dead_bars": 72,
-        "cooldown_hours": 120,
-        "close_stop": false
-      },
-      "status_note": "AÇIK",
-      "unrealized_r": -0.97,
-      "unrealized_pnl": -40.96
+      "unrealized_r": 0.23,
+      "unrealized_pnl": 0.96
     },
     {
       "opened_at": "04.12.2026 15:56",
@@ -978,7 +952,7 @@
       "direction": "SHORT",
       "score": 76,
       "entry_price": 198.7,
-      "current_price": 198.7,
+      "current_price": 197.0,
       "stop_loss": 204.589789,
       "tp1_price": 189.865317,
       "tp2_price": 179.852676,
@@ -993,6 +967,166 @@
         "tp2_r": 3.2,
         "tp1_weight": 0.35,
         "cost_r": 0.05060453160959056,
+        "max_bars": 48,
+        "cooldown_hours": 48,
+        "close_stop": true
+      },
+      "status_note": "AÇIK",
+      "unrealized_r": 0.29,
+      "unrealized_pnl": 0.85
+    },
+    {
+      "opened_at": "04.12.2026 16:54",
+      "portfolio": "SCALPER",
+      "market": "CRYPTO",
+      "engine_name": "1H • Short Dip Kırılımı",
+      "symbol": "JUPUSDT",
+      "direction": "SHORT",
+      "score": 98,
+      "entry_price": 0.2214,
+      "current_price": 0.2214,
+      "stop_loss": 0.229714,
+      "tp1_price": 0.212544,
+      "tp2_price": 0.199785,
+      "pos_size": 99.83,
+      "qty": 450.903342,
+      "entry_bar_ts": 1796396400000,
+      "setup_tag": "D90 • Δ -16.0%",
+      "exit_rules": {
+        "mode": "SCALPER_PAKET_D",
+        "init_risk": 0.008313502923732646,
+        "tp1_r": 1.0652549329980607,
+        "tp2_r": 2.599999999999999,
+        "tp1_weight": 0.4,
+        "cost_r": 0.03994705998742727,
+        "max_bars": 48,
+        "cooldown_hours": 48,
+        "close_stop": true
+      },
+      "status_note": "YENİ AÇILDI",
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
+    },
+    {
+      "opened_at": "04.12.2026 16:54",
+      "portfolio": "SCALPER",
+      "market": "CRYPTO",
+      "engine_name": "1H • Short Dip Kırılımı",
+      "symbol": "AVAXUSDT",
+      "direction": "SHORT",
+      "score": 96,
+      "entry_price": 5.985,
+      "current_price": 5.985,
+      "stop_loss": 6.163098,
+      "tp1_price": 5.780187,
+      "tp2_price": 5.521944,
+      "pos_size": 99.83,
+      "qty": 16.680033,
+      "entry_bar_ts": 1796396400000,
+      "setup_tag": "D120 • Δ -4.9%",
+      "exit_rules": {
+        "mode": "SCALPER_PAKET_D",
+        "init_risk": 0.17809843422365024,
+        "tp1_r": 1.1500000000000012,
+        "tp2_r": 2.6,
+        "tp1_weight": 0.4,
+        "cost_r": 0.05040751783772758,
+        "max_bars": 48,
+        "cooldown_hours": 48,
+        "close_stop": true
+      },
+      "status_note": "YENİ AÇILDI",
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
+    },
+    {
+      "opened_at": "04.12.2026 16:54",
+      "portfolio": "SCALPER",
+      "market": "CRYPTO",
+      "engine_name": "1H • Short Dip Kırılımı",
+      "symbol": "RENDERUSDT",
+      "direction": "SHORT",
+      "score": 96,
+      "entry_price": 1.172,
+      "current_price": 1.172,
+      "stop_loss": 1.209589,
+      "tp1_price": 1.128772,
+      "tp2_price": 1.074268,
+      "pos_size": 99.83,
+      "qty": 85.179181,
+      "entry_bar_ts": 1796396400000,
+      "setup_tag": "D120 • Δ -29.5%",
+      "exit_rules": {
+        "mode": "SCALPER_PAKET_D",
+        "init_risk": 0.03758917345131829,
+        "tp1_r": 1.1499999999999981,
+        "tp2_r": 2.5999999999999988,
+        "tp1_weight": 0.4,
+        "cost_r": 0.046768785758930946,
+        "max_bars": 48,
+        "cooldown_hours": 48,
+        "close_stop": true
+      },
+      "status_note": "YENİ AÇILDI",
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
+    },
+    {
+      "opened_at": "04.12.2026 16:54",
+      "portfolio": "SCALPER",
+      "market": "CRYPTO",
+      "engine_name": "1H • Short Dip Kırılımı",
+      "symbol": "UNIUSDT",
+      "direction": "SHORT",
+      "score": 82,
+      "entry_price": 4.151,
+      "current_price": 4.151,
+      "stop_loss": 4.315409,
+      "tp1_price": 3.98496,
+      "tp2_price": 3.7359,
+      "pos_size": 99.83,
+      "qty": 24.049627,
+      "entry_bar_ts": 1796396400000,
+      "setup_tag": "ABS90 • Δ -9.3%",
+      "exit_rules": {
+        "mode": "SCALPER_PAKET_D",
+        "init_risk": 0.16440869503430822,
+        "tp1_r": 1.0099222548135398,
+        "tp2_r": 2.5248056370338454,
+        "tp1_weight": 0.4,
+        "cost_r": 0.0378720845555077,
+        "max_bars": 48,
+        "cooldown_hours": 48,
+        "close_stop": true
+      },
+      "status_note": "YENİ AÇILDI",
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
+    },
+    {
+      "opened_at": "04.12.2026 16:54",
+      "portfolio": "SCALPER",
+      "market": "CRYPTO",
+      "engine_name": "1H • Short Trend Takip",
+      "symbol": "DOGEUSDT",
+      "direction": "SHORT",
+      "score": 76,
+      "entry_price": 0.05473,
+      "current_price": 0.05473,
+      "stop_loss": 0.057082,
+      "tp1_price": 0.051201,
+      "tp2_price": 0.047202,
+      "pos_size": 99.83,
+      "qty": 1824.045313,
+      "entry_bar_ts": 1796396400000,
+      "setup_tag": "H4_TEPE • Δ -11.4%",
+      "exit_rules": {
+        "mode": "SCALPER_PAKET_D",
+        "init_risk": 0.002352397832550805,
+        "tp1_r": 1.5,
+        "tp2_r": 3.2,
+        "tp1_weight": 0.35,
+        "cost_r": 0.03489843378701846,
         "max_bars": 48,
         "cooldown_hours": 48,
         "close_stop": true
@@ -1236,6 +1370,24 @@
       "pnl_money": 7.3,
       "exit_reason": "TP2",
       "equity_after": 9983.06
+    },
+    {
+      "closed_at": "04.12.2026 16:54",
+      "opened_at": "04.12.2026 11:57",
+      "portfolio": "SWING",
+      "engine": "Kripto Swing (✅ 1D Kapanış)",
+      "symbol": "AVGOBUSDT",
+      "direction": "LONG",
+      "score": 63,
+      "entry_price": 343.9,
+      "exit_price": 314.984443,
+      "stop_loss": 314.984443,
+      "stop_pct": 8.41,
+      "pos_size": 500.0,
+      "r_val": -1.02,
+      "pnl_money": -42.79,
+      "exit_reason": "STOP",
+      "equity_after": 9957.21
     }
   ],
   "cooldowns": {
@@ -1277,7 +1429,12 @@
     "SCALPER|1H • Short Dip Kırılımı|BCHUSDT": 1796367600000,
     "SCALPER|1H • Short Dip Kırılımı|TIAUSDT": 1796374800000,
     "SWING|Kripto Swing (✅ 1D Kapanış)|AVGOBUSDT": 1796256000000,
-    "SCALPER|1H • Short Trend Takip|BCHUSDT": 1796392800000
+    "SCALPER|1H • Short Trend Takip|BCHUSDT": 1796392800000,
+    "SCALPER|1H • Short Dip Kırılımı|JUPUSDT": 1796396400000,
+    "SCALPER|1H • Short Dip Kırılımı|AVAXUSDT": 1796396400000,
+    "SCALPER|1H • Short Dip Kırılımı|RENDERUSDT": 1796396400000,
+    "SCALPER|1H • Short Dip Kırılımı|UNIUSDT": 1796396400000,
+    "SCALPER|1H • Short Trend Takip|DOGEUSDT": 1796396400000
   },
-  "last_scan": "04.12.2026 15:56"
+  "last_scan": "04.12.2026 16:54"
 }
