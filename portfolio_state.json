@@ -753,7 +753,7 @@
       "direction": "SHORT",
       "score": 96,
       "entry_price": 0.1182,
-      "current_price": 0.1168,
+      "current_price": 0.116,
       "stop_loss": 0.122874,
       "tp1_price": 0.113472,
       "tp2_price": 0.10638,
@@ -773,8 +773,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.3,
-      "unrealized_pnl": 1.18
+      "unrealized_r": 0.47,
+      "unrealized_pnl": 1.86
     },
     {
       "opened_at": "04.12.2026 03:37",
@@ -785,7 +785,7 @@
       "direction": "SHORT",
       "score": 76,
       "entry_price": 8.575,
-      "current_price": 8.519,
+      "current_price": 8.464,
       "stop_loss": 8.818817,
       "tp1_price": 8.209275,
       "tp2_price": 7.794786,
@@ -805,8 +805,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.23,
-      "unrealized_pnl": 0.65
+      "unrealized_r": 0.46,
+      "unrealized_pnl": 1.29
     },
     {
       "opened_at": "04.12.2026 03:37",
@@ -817,7 +817,7 @@
       "direction": "SHORT",
       "score": 69,
       "entry_price": 0.1182,
-      "current_price": 0.1168,
+      "current_price": 0.116,
       "stop_loss": 0.122661,
       "tp1_price": 0.111509,
       "tp2_price": 0.103926,
@@ -837,8 +837,40 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.31,
-      "unrealized_pnl": 1.18
+      "unrealized_r": 0.49,
+      "unrealized_pnl": 1.86
+    },
+    {
+      "opened_at": "04.12.2026 06:02",
+      "portfolio": "SCALPER",
+      "market": "CRYPTO",
+      "engine_name": "1H • Short Dip Kırılımı",
+      "symbol": "SUIUSDT",
+      "direction": "SHORT",
+      "score": 96,
+      "entry_price": 0.6337,
+      "current_price": 0.6337,
+      "stop_loss": 0.655734,
+      "tp1_price": 0.608361,
+      "tp2_price": 0.576412,
+      "pos_size": 99.83,
+      "qty": 157.535111,
+      "entry_bar_ts": 1796360400000,
+      "setup_tag": "D120 • Δ -2.3%",
+      "exit_rules": {
+        "mode": "SCALPER_PAKET_D",
+        "init_risk": 0.022033697090947935,
+        "tp1_r": 1.1499999999999988,
+        "tp2_r": 2.6,
+        "tp1_weight": 0.4,
+        "cost_r": 0.04314074011621558,
+        "max_bars": 48,
+        "cooldown_hours": 48,
+        "close_stop": true
+      },
+      "status_note": "YENİ AÇILDI",
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
     }
   ],
   "closed_trades": [
@@ -1080,7 +1112,7 @@
   "cooldowns": {
     "BIST|Spot Long Dipten Topla|SISE": 1795674600000,
     "BIST|Spot Long Dipten Topla|PETKM": 1795674600000,
-    "SCALPER|1H • Short Dip Kırılımı|SUIUSDT": 1795730400000,
+    "SCALPER|1H • Short Dip Kırılımı|SUIUSDT": 1796360400000,
     "BIST|Spot Long Dipten Topla|TRALT": 1795761000000,
     "BIST|Spot Long Dipten Topla|ENJSA": 1795761000000,
     "BIST|Spot Long Dipten Topla|AEFES": 1795761000000,
@@ -1114,5 +1146,5 @@
     "SCALPER|1H • Short Trend Takip|LINKUSDT": 1796349600000,
     "SCALPER|1H • Short Trend Takip|FETUSDT": 1796349600000
   },
-  "last_scan": "04.12.2026 05:04"
+  "last_scan": "04.12.2026 06:02"
 }
