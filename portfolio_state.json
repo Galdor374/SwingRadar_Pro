@@ -841,6 +841,38 @@
       "status_note": "YENİ AÇILDI",
       "unrealized_r": 0.0,
       "unrealized_pnl": 0.0
+    },
+    {
+      "opened_at": "05.12.2026 02:32",
+      "portfolio": "SCALPER",
+      "market": "CRYPTO",
+      "engine_name": "1H • Short Dip Kırılımı",
+      "symbol": "SPCXBUSDT",
+      "direction": "SHORT",
+      "score": 96,
+      "entry_price": 129.46,
+      "current_price": 129.46,
+      "stop_loss": 132.6965,
+      "tp1_price": 125.738025,
+      "tp2_price": 121.0451,
+      "pos_size": 100.73,
+      "qty": 0.778078,
+      "entry_bar_ts": 1796432400000,
+      "setup_tag": "D120 • Δ -29.4%",
+      "exit_rules": {
+        "mode": "SCALPER_PAKET_D",
+        "init_risk": 3.2365000000000066,
+        "tp1_r": 1.149999999999998,
+        "tp2_r": 2.6,
+        "tp1_weight": 0.4,
+        "cost_r": 0.05999999999999989,
+        "max_bars": 48,
+        "cooldown_hours": 48,
+        "close_stop": true
+      },
+      "status_note": "YENİ AÇILDI",
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
     }
   ],
   "closed_trades": [
@@ -1376,7 +1408,8 @@
     "SCALPER|1H • Short Dip Kırılımı|RENDERUSDT": 1796396400000,
     "SCALPER|1H • Short Dip Kırılımı|UNIUSDT": 1796396400000,
     "SCALPER|1H • Short Trend Takip|DOGEUSDT": 1796396400000,
-    "SCALPER|1H • Short Dip Kırılımı|PEPEUSDT": 1796418000000
+    "SCALPER|1H • Short Dip Kırılımı|PEPEUSDT": 1796418000000,
+    "SCALPER|1H • Short Dip Kırılımı|SPCXBUSDT": 1796432400000
   },
-  "last_scan": "05.12.2026 01:04"
+  "last_scan": "05.12.2026 02:32"
 }
