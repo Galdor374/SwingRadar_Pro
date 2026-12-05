@@ -225,10 +225,10 @@
       "currency": "$",
       "initial": 10000.0,
       "alloc_pct": 0.05,
-      "equity": 9957.21,
+      "equity": 9898.93,
       "peak_equity": 10000.0,
-      "max_dd_pct": 0.43,
-      "cum_r": -1.02,
+      "max_dd_pct": 1.01,
+      "cum_r": -2.03,
       "curve": [
         {
           "date": "26.11.2026 19:46",
@@ -243,6 +243,13 @@
           "ret_pct": -0.43,
           "cum_r": -1.02,
           "dd_pct": 0.43
+        },
+        {
+          "date": "05.12.2026 05:55",
+          "equity": 9898.93,
+          "ret_pct": -1.01,
+          "cum_r": -2.03,
+          "dd_pct": 1.01
         }
       ]
     }
@@ -810,39 +817,6 @@
       "unrealized_pnl": -18.8
     },
     {
-      "opened_at": "04.12.2026 02:01",
-      "portfolio": "SWING",
-      "market": "CRYPTO",
-      "engine_name": "Kripto Swing (✅ 1D Kapanış)",
-      "symbol": "SXTUSDT",
-      "direction": "LONG",
-      "score": 60,
-      "entry_price": 0.0093,
-      "current_price": 0.0093,
-      "stop_loss": 0.00823,
-      "tp1_price": 0.011225,
-      "tp2_price": 0.013043,
-      "pos_size": 500.0,
-      "qty": 53763.44086,
-      "entry_bar_ts": 1796256000000,
-      "setup_tag": "✅ 1D Kapanış • MA Sıkışma Patlaması",
-      "exit_rules": {
-        "mode": "SWING_V25_45G",
-        "init_risk": 0.0010695,
-        "tp1_r": 1.8,
-        "tp2_r": 3.5,
-        "tp1_weight": 0.35,
-        "cost_r": 0.013043478260869565,
-        "max_bars": 270,
-        "dead_bars": 72,
-        "cooldown_hours": 120,
-        "close_stop": false
-      },
-      "status_note": "YENİ AÇILDI",
-      "unrealized_r": 0.0,
-      "unrealized_pnl": 0.0
-    },
-    {
       "opened_at": "05.12.2026 02:32",
       "portfolio": "SCALPER",
       "market": "CRYPTO",
@@ -851,7 +825,7 @@
       "direction": "SHORT",
       "score": 96,
       "entry_price": 129.46,
-      "current_price": 131.19,
+      "current_price": 131.37,
       "stop_loss": 132.6965,
       "tp1_price": 125.738025,
       "tp2_price": 121.0451,
@@ -871,8 +845,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.53,
-      "unrealized_pnl": -1.35
+      "unrealized_r": -0.59,
+      "unrealized_pnl": -1.49
     }
   ],
   "closed_trades": [
@@ -1361,6 +1335,24 @@
       "pnl_money": 0.0,
       "exit_reason": "TP2",
       "equity_after": 10073.27
+    },
+    {
+      "closed_at": "05.12.2026 05:55",
+      "opened_at": "04.12.2026 02:01",
+      "portfolio": "SWING",
+      "engine": "Kripto Swing (✅ 1D Kapanış)",
+      "symbol": "SXTUSDT",
+      "direction": "LONG",
+      "score": 60,
+      "entry_price": 0.0093,
+      "exit_price": 0.00823,
+      "stop_loss": 0.00823,
+      "stop_pct": 11.51,
+      "pos_size": 500.0,
+      "r_val": -1.01,
+      "pnl_money": -58.28,
+      "exit_reason": "STOP",
+      "equity_after": 9898.93
     }
   ],
   "cooldowns": {
@@ -1411,5 +1403,5 @@
     "SCALPER|1H • Short Dip Kırılımı|PEPEUSDT": 1796418000000,
     "SCALPER|1H • Short Dip Kırılımı|SPCXBUSDT": 1796432400000
   },
-  "last_scan": "05.12.2026 04:55"
+  "last_scan": "05.12.2026 05:55"
 }
