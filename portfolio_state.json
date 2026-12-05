@@ -832,7 +832,7 @@
       "direction": "SHORT",
       "score": 96,
       "entry_price": 129.46,
-      "current_price": 132.01,
+      "current_price": 132.33,
       "stop_loss": 132.6965,
       "tp1_price": 125.738025,
       "tp2_price": 121.0451,
@@ -852,8 +852,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.79,
-      "unrealized_pnl": -1.98
+      "unrealized_r": -0.89,
+      "unrealized_pnl": -2.23
     },
     {
       "opened_at": "05.12.2026 08:16",
@@ -864,7 +864,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 1.0016,
-      "current_price": 1.0012,
+      "current_price": 1.0013,
       "stop_loss": 0.999228,
       "tp1_price": 1.005869,
       "tp2_price": 1.009901,
@@ -885,8 +885,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.17,
-      "unrealized_pnl": -0.2
+      "unrealized_r": -0.13,
+      "unrealized_pnl": -0.15
     },
     {
       "opened_at": "05.12.2026 16:44",
@@ -1497,5 +1497,5 @@
     "SCALPER|1H • Short Dip Kırılımı|ZAMAUSDT": 1796464800000,
     "SWING|Kripto Swing (⚡ 4H Tutunma)|BFUSDUSDT": 1796472000000
   },
-  "last_scan": "05.12.2026 20:44"
+  "last_scan": "05.12.2026 21:42"
 }
