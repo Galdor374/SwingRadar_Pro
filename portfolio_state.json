@@ -825,7 +825,7 @@
       "direction": "SHORT",
       "score": 96,
       "entry_price": 129.46,
-      "current_price": 131.61,
+      "current_price": 131.6,
       "stop_loss": 132.6965,
       "tp1_price": 125.738025,
       "tp2_price": 121.0451,
@@ -890,7 +890,7 @@
       "direction": "SHORT",
       "score": 66,
       "entry_price": 0.04454,
-      "current_price": 0.04256,
+      "current_price": 0.04326,
       "stop_loss": 0.046551,
       "tp1_price": 0.042758,
       "tp2_price": 0.040086,
@@ -910,8 +910,8 @@
         "close_stop": true
       },
       "status_note": "TP1 ALINDI • AÇIK",
-      "unrealized_r": 0.95,
-      "unrealized_pnl": 4.3
+      "unrealized_r": 0.74,
+      "unrealized_pnl": 3.35
     }
   ],
   "closed_trades": [
@@ -1470,5 +1470,5 @@
     "SWING|Kripto Swing (⚡ 4H Tutunma)|RLUSDUSDT": 1796443200000,
     "SCALPER|1H • Short Dip Kırılımı|ZAMAUSDT": 1796464800000
   },
-  "last_scan": "05.12.2026 14:01"
+  "last_scan": "05.12.2026 14:45"
 }
