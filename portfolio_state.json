@@ -825,7 +825,7 @@
       "direction": "SHORT",
       "score": 96,
       "entry_price": 129.46,
-      "current_price": 130.87,
+      "current_price": 131.17,
       "stop_loss": 132.6965,
       "tp1_price": 125.738025,
       "tp2_price": 121.0451,
@@ -845,8 +845,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.44,
-      "unrealized_pnl": -1.1
+      "unrealized_r": -0.53,
+      "unrealized_pnl": -1.33
     },
     {
       "opened_at": "05.12.2026 08:16",
@@ -890,7 +890,7 @@
       "direction": "SHORT",
       "score": 66,
       "entry_price": 0.04454,
-      "current_price": 0.04209,
+      "current_price": 0.04333,
       "stop_loss": 0.046551,
       "tp1_price": 0.042758,
       "tp2_price": 0.040086,
@@ -910,8 +910,41 @@
         "close_stop": true
       },
       "status_note": "TP1 ALINDI • AÇIK",
-      "unrealized_r": 1.09,
-      "unrealized_pnl": 4.94
+      "unrealized_r": 0.72,
+      "unrealized_pnl": 3.25
+    },
+    {
+      "opened_at": "05.12.2026 16:44",
+      "portfolio": "SWING",
+      "market": "CRYPTO",
+      "engine_name": "Kripto Swing (⚡ 4H Tutunma)",
+      "symbol": "BFUSDUSDT",
+      "direction": "LONG",
+      "score": 70,
+      "entry_price": 1.0001,
+      "current_price": 1.0001,
+      "stop_loss": 0.998697,
+      "tp1_price": 1.002625,
+      "tp2_price": 1.005009,
+      "pos_size": 494.95,
+      "qty": 494.90051,
+      "entry_bar_ts": 1796472000000,
+      "setup_tag": "⚡ 4H Tutunma • MA Sıkışma Patlaması",
+      "exit_rules": {
+        "mode": "SWING_V25_45G",
+        "init_risk": 0.0014026736292020484,
+        "tp1_r": 1.8,
+        "tp2_r": 3.5,
+        "tp1_weight": 0.35,
+        "cost_r": 1.0694932654101466,
+        "max_bars": 270,
+        "dead_bars": 72,
+        "cooldown_hours": 120,
+        "close_stop": false
+      },
+      "status_note": "YENİ AÇILDI",
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
     }
   ],
   "closed_trades": [
@@ -1468,7 +1501,8 @@
     "SCALPER|1H • Short Dip Kırılımı|PEPEUSDT": 1796418000000,
     "SCALPER|1H • Short Dip Kırılımı|SPCXBUSDT": 1796432400000,
     "SWING|Kripto Swing (⚡ 4H Tutunma)|RLUSDUSDT": 1796443200000,
-    "SCALPER|1H • Short Dip Kırılımı|ZAMAUSDT": 1796464800000
+    "SCALPER|1H • Short Dip Kırılımı|ZAMAUSDT": 1796464800000,
+    "SWING|Kripto Swing (⚡ 4H Tutunma)|BFUSDUSDT": 1796472000000
   },
-  "last_scan": "05.12.2026 15:41"
+  "last_scan": "05.12.2026 16:44"
 }
