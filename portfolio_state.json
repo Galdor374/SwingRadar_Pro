@@ -832,7 +832,7 @@
       "direction": "SHORT",
       "score": 96,
       "entry_price": 129.46,
-      "current_price": 132.23,
+      "current_price": 132.32,
       "stop_loss": 132.6965,
       "tp1_price": 125.738025,
       "tp2_price": 121.0451,
@@ -852,8 +852,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.86,
-      "unrealized_pnl": -2.16
+      "unrealized_r": -0.88,
+      "unrealized_pnl": -2.23
     },
     {
       "opened_at": "05.12.2026 08:16",
@@ -864,7 +864,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 1.0016,
-      "current_price": 1.0011,
+      "current_price": 1.001,
       "stop_loss": 0.999228,
       "tp1_price": 1.005869,
       "tp2_price": 1.009901,
@@ -885,8 +885,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.21,
-      "unrealized_pnl": -0.25
+      "unrealized_r": -0.25,
+      "unrealized_pnl": -0.3
     },
     {
       "opened_at": "05.12.2026 16:44",
@@ -897,7 +897,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 1.0001,
-      "current_price": 1.0002,
+      "current_price": 1.0003,
       "stop_loss": 0.998697,
       "tp1_price": 1.002625,
       "tp2_price": 1.005009,
@@ -918,8 +918,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.07,
-      "unrealized_pnl": 0.05
+      "unrealized_r": 0.14,
+      "unrealized_pnl": 0.1
     },
     {
       "opened_at": "06.12.2026 00:54",
@@ -950,7 +950,7 @@
         "cooldown_hours": 120,
         "close_stop": false
       },
-      "status_note": "YENİ AÇILDI",
+      "status_note": "AÇIK",
       "unrealized_r": 0.0,
       "unrealized_pnl": 0.0
     }
@@ -1531,5 +1531,5 @@
     "SWING|Kripto Swing (⚡ 4H Tutunma)|BFUSDUSDT": 1796472000000,
     "SWING|Kripto Swing (✅ 1D Kapanış)|BFUSDUSDT": 1796428800000
   },
-  "last_scan": "06.12.2026 00:54"
+  "last_scan": "06.12.2026 02:10"
 }
