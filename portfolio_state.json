@@ -832,7 +832,7 @@
       "direction": "SHORT",
       "score": 96,
       "entry_price": 129.46,
-      "current_price": 132.45,
+      "current_price": 132.37,
       "stop_loss": 132.6965,
       "tp1_price": 125.738025,
       "tp2_price": 121.0451,
@@ -852,8 +852,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.92,
-      "unrealized_pnl": -2.33
+      "unrealized_r": -0.9,
+      "unrealized_pnl": -2.26
     },
     {
       "opened_at": "05.12.2026 08:16",
@@ -1531,5 +1531,5 @@
     "SWING|Kripto Swing (⚡ 4H Tutunma)|BFUSDUSDT": 1796472000000,
     "SWING|Kripto Swing (✅ 1D Kapanış)|BFUSDUSDT": 1796428800000
   },
-  "last_scan": "06.12.2026 08:13"
+  "last_scan": "06.12.2026 09:47"
 }
