@@ -839,7 +839,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 1.0016,
-      "current_price": 1.0011,
+      "current_price": 1.0008,
       "stop_loss": 0.999228,
       "tp1_price": 1.005869,
       "tp2_price": 1.009901,
@@ -860,8 +860,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.21,
-      "unrealized_pnl": -0.25
+      "unrealized_r": -0.34,
+      "unrealized_pnl": -0.4
     },
     {
       "opened_at": "05.12.2026 16:44",
@@ -928,6 +928,39 @@
       "status_note": "AÇIK",
       "unrealized_r": -0.26,
       "unrealized_pnl": -0.2
+    },
+    {
+      "opened_at": "06.12.2026 16:41",
+      "portfolio": "SWING",
+      "market": "CRYPTO",
+      "engine_name": "Kripto Swing (⚡ 4H Tutunma)",
+      "symbol": "ESPUSDT",
+      "direction": "LONG",
+      "score": 70,
+      "entry_price": 0.09674,
+      "current_price": 0.09674,
+      "stop_loss": 0.085615,
+      "tp1_price": 0.116765,
+      "tp2_price": 0.135678,
+      "pos_size": 494.95,
+      "qty": 5116.29109,
+      "entry_bar_ts": 1796558400000,
+      "setup_tag": "⚡ 4H Tutunma • MA Sıkışma Patlaması",
+      "exit_rules": {
+        "mode": "SWING_V25_45G",
+        "init_risk": 0.0111251,
+        "tp1_r": 1.8,
+        "tp2_r": 3.5,
+        "tp1_weight": 0.35,
+        "cost_r": 0.013043478260869566,
+        "max_bars": 270,
+        "dead_bars": 72,
+        "cooldown_hours": 120,
+        "close_stop": false
+      },
+      "status_note": "YENİ AÇILDI",
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
     }
   ],
   "closed_trades": [
@@ -1522,7 +1555,8 @@
     "SWING|Kripto Swing (⚡ 4H Tutunma)|RLUSDUSDT": 1796443200000,
     "SCALPER|1H • Short Dip Kırılımı|ZAMAUSDT": 1796464800000,
     "SWING|Kripto Swing (⚡ 4H Tutunma)|BFUSDUSDT": 1796472000000,
-    "SWING|Kripto Swing (✅ 1D Kapanış)|BFUSDUSDT": 1796428800000
+    "SWING|Kripto Swing (✅ 1D Kapanış)|BFUSDUSDT": 1796428800000,
+    "SWING|Kripto Swing (⚡ 4H Tutunma)|ESPUSDT": 1796558400000
   },
-  "last_scan": "06.12.2026 15:40"
+  "last_scan": "06.12.2026 16:41"
 }
