@@ -327,7 +327,7 @@
       "direction": "LONG",
       "score": 100,
       "entry_price": 31.280001,
-      "current_price": 29.959999,
+      "current_price": 30.219999,
       "stop_loss": 29.511379,
       "tp1_price": 35.701556,
       "tp2_price": null,
@@ -346,8 +346,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.75,
-      "unrealized_pnl": -422.0
+      "unrealized_r": -0.6,
+      "unrealized_pnl": -338.88
     },
     {
       "opened_at": "27.11.2026 08:57",
@@ -358,7 +358,7 @@
       "direction": "LONG",
       "score": 90,
       "entry_price": 34.700001,
-      "current_price": 35.240002,
+      "current_price": 35.119999,
       "stop_loss": 30.962606,
       "tp1_price": 44.043489,
       "tp2_price": null,
@@ -377,8 +377,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.14,
-      "unrealized_pnl": 155.62
+      "unrealized_r": 0.11,
+      "unrealized_pnl": 121.04
     },
     {
       "opened_at": "27.11.2026 08:57",
@@ -389,7 +389,7 @@
       "direction": "LONG",
       "score": 60,
       "entry_price": 107.900002,
-      "current_price": 104.300003,
+      "current_price": 104.699997,
       "stop_loss": 102.289064,
       "tp1_price": 121.927346,
       "tp2_price": null,
@@ -408,8 +408,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.64,
-      "unrealized_pnl": -333.64
+      "unrealized_r": -0.57,
+      "unrealized_pnl": -296.57
     },
     {
       "opened_at": "27.11.2026 09:59",
@@ -420,7 +420,7 @@
       "direction": "LONG",
       "score": 83,
       "entry_price": 15.26,
-      "current_price": 14.86,
+      "current_price": 14.92,
       "stop_loss": 14.251355,
       "tp1_price": 17.781614,
       "tp2_price": null,
@@ -439,8 +439,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.4,
-      "unrealized_pnl": -262.12
+      "unrealized_r": -0.34,
+      "unrealized_pnl": -222.8
     },
     {
       "opened_at": "27.11.2026 09:59",
@@ -451,7 +451,7 @@
       "direction": "LONG",
       "score": 76,
       "entry_price": 30.1,
-      "current_price": 29.879999,
+      "current_price": 29.82,
       "stop_loss": 27.977748,
       "tp1_price": 35.405631,
       "tp2_price": null,
@@ -470,8 +470,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.1,
-      "unrealized_pnl": -73.09
+      "unrealized_r": -0.13,
+      "unrealized_pnl": -93.02
     },
     {
       "opened_at": "27.11.2026 09:59",
@@ -482,7 +482,7 @@
       "direction": "LONG",
       "score": 76,
       "entry_price": 36.18,
-      "current_price": 34.240002,
+      "current_price": 34.139999,
       "stop_loss": 33.418054,
       "tp1_price": 43.084865,
       "tp2_price": null,
@@ -501,8 +501,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.7,
-      "unrealized_pnl": -536.21
+      "unrealized_r": -0.74,
+      "unrealized_pnl": -563.85
     },
     {
       "opened_at": "27.11.2026 09:59",
@@ -513,7 +513,7 @@
       "direction": "LONG",
       "score": 69,
       "entry_price": 60.799999,
-      "current_price": 60.349998,
+      "current_price": 60.599998,
       "stop_loss": 56.052945,
       "tp1_price": 72.667634,
       "tp2_price": null,
@@ -532,8 +532,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.09,
-      "unrealized_pnl": -74.01
+      "unrealized_r": -0.04,
+      "unrealized_pnl": -32.89
     },
     {
       "opened_at": "27.11.2026 10:50",
@@ -544,7 +544,7 @@
       "direction": "LONG",
       "score": 86,
       "entry_price": 76.5,
-      "current_price": 73.150002,
+      "current_price": 73.25,
       "stop_loss": 71.765812,
       "tp1_price": 88.33547,
       "tp2_price": null,
@@ -563,8 +563,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.71,
-      "unrealized_pnl": -437.91
+      "unrealized_r": -0.69,
+      "unrealized_pnl": -424.84
     },
     {
       "opened_at": "02.12.2026 13:58",
@@ -575,7 +575,7 @@
       "direction": "LONG",
       "score": 76,
       "entry_price": 12.02,
-      "current_price": 11.08,
+      "current_price": 11.11,
       "stop_loss": 10.899692,
       "tp1_price": 14.820772,
       "tp2_price": null,
@@ -594,8 +594,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.84,
-      "unrealized_pnl": -782.03
+      "unrealized_r": -0.81,
+      "unrealized_pnl": -757.07
     },
     {
       "opened_at": "02.12.2026 13:58",
@@ -606,7 +606,7 @@
       "direction": "SHORT",
       "score": 71,
       "entry_price": 244.899994,
-      "current_price": 244.100006,
+      "current_price": 244.899994,
       "stop_loss": 258.154891,
       "tp1_price": 225.017649,
       "tp2_price": 202.484324,
@@ -626,8 +626,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.06,
-      "unrealized_pnl": 32.67
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
     },
     {
       "opened_at": "03.12.2026 15:19",
@@ -638,7 +638,7 @@
       "direction": "SHORT",
       "score": 78,
       "entry_price": 140.199997,
-      "current_price": 134.0,
+      "current_price": 134.399994,
       "stop_loss": 145.056818,
       "tp1_price": 134.371811,
       "tp2_price": 128.543625,
@@ -658,8 +658,8 @@
         "close_stop": false
       },
       "status_note": "TP1 ALINDI • AÇIK",
-      "unrealized_r": 1.24,
-      "unrealized_pnl": 429.36
+      "unrealized_r": 1.2,
+      "unrealized_pnl": 415.08
     },
     {
       "opened_at": "03.12.2026 15:19",
@@ -670,7 +670,7 @@
       "direction": "SHORT",
       "score": 72,
       "entry_price": 79.849998,
-      "current_price": 76.800003,
+      "current_price": 77.150002,
       "stop_loss": 82.143373,
       "tp1_price": 76.409936,
       "tp2_price": 72.511198,
@@ -690,8 +690,8 @@
         "close_stop": false
       },
       "status_note": "TP1 ALINDI • AÇIK",
-      "unrealized_r": 1.39,
-      "unrealized_pnl": 399.43
+      "unrealized_r": 1.29,
+      "unrealized_pnl": 370.91
     },
     {
       "opened_at": "05.12.2026 08:16",
@@ -702,7 +702,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 1.0016,
-      "current_price": 1.0005,
+      "current_price": 1.0006,
       "stop_loss": 0.999228,
       "tp1_price": 1.005869,
       "tp2_price": 1.009901,
@@ -723,8 +723,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.46,
-      "unrealized_pnl": -0.54
+      "unrealized_r": -0.42,
+      "unrealized_pnl": -0.49
     },
     {
       "opened_at": "05.12.2026 16:44",
@@ -801,7 +801,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 0.09674,
-      "current_price": 0.10176,
+      "current_price": 0.09961,
       "stop_loss": 0.085615,
       "tp1_price": 0.116765,
       "tp2_price": 0.135678,
@@ -822,8 +822,8 @@
         "close_stop": false
       },
       "status_note": "TP1 ALINDI • AÇIK",
-      "unrealized_r": 0.92,
-      "unrealized_pnl": 52.55
+      "unrealized_r": 0.8,
+      "unrealized_pnl": 45.4
     },
     {
       "opened_at": "07.12.2026 05:13",
@@ -834,7 +834,7 @@
       "direction": "SHORT",
       "score": 63,
       "entry_price": 0.1088,
-      "current_price": 0.1059,
+      "current_price": 0.106,
       "stop_loss": 0.111826,
       "tp1_price": 0.104261,
       "tp2_price": 0.099117,
@@ -854,8 +854,8 @@
         "close_stop": true
       },
       "status_note": "TP1 ALINDI • AÇIK",
-      "unrealized_r": 1.15,
-      "unrealized_pnl": 3.21
+      "unrealized_r": 1.13,
+      "unrealized_pnl": 3.15
     },
     {
       "opened_at": "07.12.2026 09:24",
@@ -931,7 +931,7 @@
       "direction": "SHORT",
       "score": 62,
       "entry_price": 647.5,
-      "current_price": 629.5,
+      "current_price": 633.0,
       "stop_loss": 682.624453,
       "tp1_price": 605.350656,
       "tp2_price": 563.201312,
@@ -951,8 +951,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.51,
-      "unrealized_pnl": 274.57
+      "unrealized_r": 0.41,
+      "unrealized_pnl": 221.18
     },
     {
       "opened_at": "08.12.2026 00:59",
@@ -996,7 +996,7 @@
       "direction": "SHORT",
       "score": 66,
       "entry_price": 5.094,
-      "current_price": 5.127,
+      "current_price": 5.069,
       "stop_loss": 5.224103,
       "tp1_price": 4.944381,
       "tp2_price": 4.755731,
@@ -1016,8 +1016,39 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.25,
-      "unrealized_pnl": -0.65
+      "unrealized_r": 0.19,
+      "unrealized_pnl": 0.49
+    },
+    {
+      "opened_at": "08.12.2026 10:58",
+      "portfolio": "BIST",
+      "market": "BIST",
+      "engine_name": "Spot Long Dipten Topla",
+      "symbol": "MIATK",
+      "direction": "LONG",
+      "score": 88,
+      "entry_price": 20.219999,
+      "current_price": 20.219999,
+      "stop_loss": 18.528986,
+      "tp1_price": 24.447533,
+      "tp2_price": null,
+      "pos_size": 9534.0,
+      "qty": 471.513369,
+      "entry_bar_ts": 1796711400000,
+      "setup_tag": "Paket C Dip",
+      "exit_rules": {
+        "mode": "SAF_25R_CLOSE_STOP",
+        "init_risk": 1.6910132779814475,
+        "tp1_r": 2.5,
+        "tp1_weight": 1.0,
+        "cost_r": 0.023914654694481154,
+        "max_bars": 40,
+        "cooldown_days": 5,
+        "close_stop": true
+      },
+      "status_note": "YENİ AÇILDI",
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
     }
   ],
   "closed_trades": [
@@ -1746,7 +1777,8 @@
     "SCALPER|1H • Short Dip Kırılımı|DASHUSDT": 1796648400000,
     "BIST|Short VİOP Trend|BRSAN": 1796625000000,
     "SWING|Kripto Swing (✅ 1D Kapanış)|UUSDT": 1796601600000,
-    "SCALPER|1H • Short Dip Kırılımı|INJUSDT": 1796713200000
+    "SCALPER|1H • Short Dip Kırılımı|INJUSDT": 1796713200000,
+    "BIST|Spot Long Dipten Topla|MIATK": 1796711400000
   },
-  "last_scan": "08.12.2026 10:03"
+  "last_scan": "08.12.2026 10:58"
 }
