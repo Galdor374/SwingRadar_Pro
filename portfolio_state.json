@@ -80,10 +80,10 @@
       "currency": "$",
       "initial": 10000.0,
       "alloc_pct": 0.01,
-      "equity": 10068.3,
+      "equity": 10069.33,
       "peak_equity": 10074.73,
       "max_dd_pct": 0.29,
-      "cum_r": 21.52,
+      "cum_r": 21.92,
       "curve": [
         {
           "date": "26.11.2026 19:46",
@@ -287,6 +287,13 @@
           "ret_pct": 0.68,
           "cum_r": 21.52,
           "dd_pct": 0.06
+        },
+        {
+          "date": "08.12.2026 18:54",
+          "equity": 10069.33,
+          "ret_pct": 0.69,
+          "cum_r": 21.92,
+          "dd_pct": 0.05
         }
       ]
     },
@@ -685,7 +692,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 1.0016,
-      "current_price": 1.0009,
+      "current_price": 1.0008,
       "stop_loss": 0.999228,
       "tp1_price": 1.005869,
       "tp2_price": 1.009901,
@@ -706,8 +713,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.3,
-      "unrealized_pnl": -0.35
+      "unrealized_r": -0.34,
+      "unrealized_pnl": -0.4
     },
     {
       "opened_at": "05.12.2026 16:44",
@@ -784,7 +791,7 @@
       "direction": "SHORT",
       "score": 63,
       "entry_price": 0.1088,
-      "current_price": 0.1036,
+      "current_price": 0.1048,
       "stop_loss": 0.111826,
       "tp1_price": 0.104261,
       "tp2_price": 0.099117,
@@ -804,8 +811,8 @@
         "close_stop": true
       },
       "status_note": "TP1 ALINDI • AÇIK",
-      "unrealized_r": 1.64,
-      "unrealized_pnl": 4.6
+      "unrealized_r": 1.38,
+      "unrealized_pnl": 3.88
     },
     {
       "opened_at": "07.12.2026 09:24",
@@ -816,7 +823,7 @@
       "direction": "LONG",
       "score": 60,
       "entry_price": 1.0005,
-      "current_price": 1.0006,
+      "current_price": 1.0005,
       "stop_loss": 0.997977,
       "tp1_price": 1.005042,
       "tp2_price": 1.009332,
@@ -837,8 +844,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.04,
-      "unrealized_pnl": 0.05
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
     },
     {
       "opened_at": "07.12.2026 14:29",
@@ -913,7 +920,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 1.0005,
-      "current_price": 1.0006,
+      "current_price": 1.0005,
       "stop_loss": 0.998065,
       "tp1_price": 1.004882,
       "tp2_price": 1.009021,
@@ -934,40 +941,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.04,
-      "unrealized_pnl": 0.05
-    },
-    {
-      "opened_at": "08.12.2026 08:57",
-      "portfolio": "SCALPER",
-      "market": "CRYPTO",
-      "engine_name": "1H • Short Dip Kırılımı",
-      "symbol": "INJUSDT",
-      "direction": "SHORT",
-      "score": 66,
-      "entry_price": 5.094,
-      "current_price": 5.064,
-      "stop_loss": 5.224103,
-      "tp1_price": 4.944381,
-      "tp2_price": 4.755731,
-      "pos_size": 100.68,
-      "qty": 19.764429,
-      "entry_bar_ts": 1796713200000,
-      "setup_tag": "D120 • Δ -14.2%",
-      "exit_rules": {
-        "mode": "SCALPER_PAKET_D",
-        "init_risk": 0.13010347574129355,
-        "tp1_r": 1.1500000000000028,
-        "tp2_r": 2.5999999999999974,
-        "tp1_weight": 0.4,
-        "cost_r": 0.05873017578095973,
-        "max_bars": 48,
-        "cooldown_hours": 48,
-        "close_stop": true
-      },
-      "status_note": "TP1 ALINDI • AÇIK",
-      "unrealized_r": 0.6,
-      "unrealized_pnl": 1.54
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
     },
     {
       "opened_at": "08.12.2026 10:58",
@@ -1040,7 +1015,7 @@
       "direction": "SHORT",
       "score": 96,
       "entry_price": 0.1039,
-      "current_price": 0.1036,
+      "current_price": 0.1048,
       "stop_loss": 0.106498,
       "tp1_price": 0.100913,
       "tp2_price": 0.097146,
@@ -1060,8 +1035,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.12,
-      "unrealized_pnl": 0.29
+      "unrealized_r": -0.35,
+      "unrealized_pnl": -0.87
     },
     {
       "opened_at": "08.12.2026 17:02",
@@ -1072,7 +1047,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 658.67,
-      "current_price": 665.65,
+      "current_price": 665.67,
       "stop_loss": 619.110211,
       "tp1_price": 729.87762,
       "tp2_price": 797.12926,
@@ -1094,7 +1069,39 @@
       },
       "status_note": "AÇIK",
       "unrealized_r": 0.18,
-      "unrealized_pnl": 5.26
+      "unrealized_pnl": 5.27
+    },
+    {
+      "opened_at": "08.12.2026 18:54",
+      "portfolio": "SCALPER",
+      "market": "CRYPTO",
+      "engine_name": "1H • Long Dipten Dönüş",
+      "symbol": "SKHYBUSDT",
+      "direction": "LONG",
+      "score": 62,
+      "entry_price": 128.1,
+      "current_price": 128.1,
+      "stop_loss": 125.026481,
+      "tp1_price": 132.710279,
+      "tp2_price": 137.935261,
+      "pos_size": 100.69,
+      "qty": 0.786027,
+      "entry_bar_ts": 1796749200000,
+      "setup_tag": "R8 D60 • Δ +6.6%",
+      "exit_rules": {
+        "mode": "SCALPER_PAKET_D",
+        "init_risk": 3.0735192075948135,
+        "tp1_r": 1.5,
+        "tp2_r": 3.2,
+        "tp1_weight": 0.35,
+        "cost_r": 0.06251791090980922,
+        "max_bars": 48,
+        "cooldown_hours": 48,
+        "close_stop": true
+      },
+      "status_note": "YENİ AÇILDI",
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
     }
   ],
   "closed_trades": [
@@ -1799,6 +1806,24 @@
       "pnl_money": 22.17,
       "exit_reason": "TP1+SOFT",
       "equity_after": 9921.1
+    },
+    {
+      "closed_at": "08.12.2026 18:54",
+      "opened_at": "08.12.2026 08:57",
+      "portfolio": "SCALPER",
+      "engine": "1H • Short Dip Kırılımı",
+      "symbol": "INJUSDT",
+      "direction": "SHORT",
+      "score": 66,
+      "entry_price": 5.094,
+      "exit_price": 5.094,
+      "stop_loss": 5.224103,
+      "stop_pct": 2.55,
+      "pos_size": 100.68,
+      "r_val": 0.4,
+      "pnl_money": 1.03,
+      "exit_reason": "TP1+BE",
+      "equity_after": 10069.33
     }
   ],
   "cooldowns": {
@@ -1822,7 +1847,7 @@
     "SCALPER|1H • Short Trend Takip|INJUSDT": 1796011200000,
     "BIST|Spot Long Dipten Topla|AKBNK": 1796020200000,
     "BIST|Spot Long Dipten Topla|YKBNK": 1796020200000,
-    "SCALPER|1H • Long Dipten Dönüş|SKHYBUSDT": 1796054400000,
+    "SCALPER|1H • Long Dipten Dönüş|SKHYBUSDT": 1796749200000,
     "SCALPER|1H • Long Dipten Dönüş|ASTERUSDT": 1796058000000,
     "SCALPER|1H • Short Trend Takip|XLMUSDT": 1796083200000,
     "BIST|Spot Long Trend|TUPRS": 1796106600000,
@@ -1865,5 +1890,5 @@
     "SCALPER|1H • Short Dip Kırılımı|ARBUSDT": 1796738400000,
     "SWING|Kripto Swing (⚡ 4H Tutunma)|METABUSDT": 1796731200000
   },
-  "last_scan": "08.12.2026 17:54"
+  "last_scan": "08.12.2026 18:54"
 }
