@@ -671,7 +671,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 1.0016,
-      "current_price": 1.0007,
+      "current_price": 1.0009,
       "stop_loss": 0.999228,
       "tp1_price": 1.005869,
       "tp2_price": 1.009901,
@@ -692,8 +692,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.38,
-      "unrealized_pnl": -0.44
+      "unrealized_r": -0.3,
+      "unrealized_pnl": -0.35
     },
     {
       "opened_at": "05.12.2026 16:44",
@@ -962,7 +962,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 658.67,
-      "current_price": 684.25,
+      "current_price": 682.33,
       "stop_loss": 619.110211,
       "tp1_price": 729.87762,
       "tp2_price": 797.12926,
@@ -983,8 +983,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.65,
-      "unrealized_pnl": 19.26
+      "unrealized_r": 0.6,
+      "unrealized_pnl": 17.82
     },
     {
       "opened_at": "09.12.2026 09:01",
@@ -2007,5 +2007,5 @@
     "BIST|Spot Long Dipten Topla|EKGYO": 1796970600000,
     "SCALPER|1H • Short Dip Kırılımı|KITEUSDT": 1796990400000
   },
-  "last_scan": "11.12.2026 17:18"
+  "last_scan": "11.12.2026 19:08"
 }
