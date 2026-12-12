@@ -770,7 +770,7 @@
       "direction": "LONG",
       "score": 60,
       "entry_price": 1.0005,
-      "current_price": 1.0006,
+      "current_price": 1.0007,
       "stop_loss": 0.997977,
       "tp1_price": 1.005042,
       "tp2_price": 1.009332,
@@ -791,8 +791,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.04,
-      "unrealized_pnl": 0.05
+      "unrealized_r": 0.08,
+      "unrealized_pnl": 0.1
     },
     {
       "opened_at": "07.12.2026 14:29",
@@ -867,7 +867,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 1.0005,
-      "current_price": 1.0006,
+      "current_price": 1.0007,
       "stop_loss": 0.998065,
       "tp1_price": 1.004882,
       "tp2_price": 1.009021,
@@ -888,8 +888,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.04,
-      "unrealized_pnl": 0.05
+      "unrealized_r": 0.08,
+      "unrealized_pnl": 0.1
     },
     {
       "opened_at": "08.12.2026 10:58",
@@ -962,7 +962,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 658.67,
-      "current_price": 690.26,
+      "current_price": 690.89,
       "stop_loss": 619.110211,
       "tp1_price": 729.87762,
       "tp2_price": 797.12926,
@@ -983,8 +983,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.8,
-      "unrealized_pnl": 23.79
+      "unrealized_r": 0.81,
+      "unrealized_pnl": 24.27
     },
     {
       "opened_at": "09.12.2026 09:01",
@@ -1109,6 +1109,39 @@
       "status_note": "AÇIK",
       "unrealized_r": -0.2,
       "unrealized_pnl": -99.72
+    },
+    {
+      "opened_at": "12.12.2026 05:15",
+      "portfolio": "SWING",
+      "market": "CRYPTO",
+      "engine_name": "Kripto Swing (✅ 1D Kapanış)",
+      "symbol": "AVGOBUSDT",
+      "direction": "LONG",
+      "score": 70,
+      "entry_price": 350.45,
+      "current_price": 350.45,
+      "stop_loss": 315.844446,
+      "tp1_price": 412.739998,
+      "tp2_price": 471.56944,
+      "pos_size": 496.06,
+      "qty": 1.415494,
+      "entry_bar_ts": 1796947200000,
+      "setup_tag": "✅ 1D Kapanış • MA Sıkışma Patlaması",
+      "exit_rules": {
+        "mode": "SWING_V25_45G",
+        "init_risk": 34.605554410786254,
+        "tp1_r": 1.8,
+        "tp2_r": 3.5,
+        "tp1_weight": 0.35,
+        "cost_r": 0.015190480515351941,
+        "max_bars": 270,
+        "dead_bars": 72,
+        "cooldown_hours": 120,
+        "close_stop": false
+      },
+      "status_note": "YENİ AÇILDI",
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
     }
   ],
   "closed_trades": [
@@ -1979,7 +2012,7 @@
     "SCALPER|1H • Short Trend Takip|FETUSDT": 1796349600000,
     "SCALPER|1H • Short Dip Kırılımı|BCHUSDT": 1796367600000,
     "SCALPER|1H • Short Dip Kırılımı|TIAUSDT": 1796374800000,
-    "SWING|Kripto Swing (✅ 1D Kapanış)|AVGOBUSDT": 1796256000000,
+    "SWING|Kripto Swing (✅ 1D Kapanış)|AVGOBUSDT": 1796947200000,
     "SCALPER|1H • Short Trend Takip|BCHUSDT": 1796392800000,
     "SCALPER|1H • Short Dip Kırılımı|JUPUSDT": 1796396400000,
     "SCALPER|1H • Short Dip Kırılımı|AVAXUSDT": 1796396400000,
@@ -2007,5 +2040,5 @@
     "BIST|Spot Long Dipten Topla|EKGYO": 1796970600000,
     "SCALPER|1H • Short Dip Kırılımı|KITEUSDT": 1796990400000
   },
-  "last_scan": "12.12.2026 03:21"
+  "last_scan": "12.12.2026 05:15"
 }
