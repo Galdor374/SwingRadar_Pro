@@ -685,7 +685,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 1.0016,
-      "current_price": 1.0005,
+      "current_price": 1.0004,
       "stop_loss": 0.999228,
       "tp1_price": 1.005869,
       "tp2_price": 1.009901,
@@ -706,8 +706,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.46,
-      "unrealized_pnl": -0.54
+      "unrealized_r": -0.51,
+      "unrealized_pnl": -0.59
     },
     {
       "opened_at": "05.12.2026 16:44",
@@ -2058,5 +2058,5 @@
     "SCALPER|1H • Short Dip Kırılımı|KITEUSDT": 1796990400000,
     "SCALPER|1H • Long Dipten Dönüş|PEPEUSDT": 1797062400000
   },
-  "last_scan": "13.12.2026 09:40"
+  "last_scan": "13.12.2026 11:12"
 }
