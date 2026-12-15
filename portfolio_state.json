@@ -1183,7 +1183,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 147.01,
-      "current_price": 146.06,
+      "current_price": 145.43,
       "stop_loss": 135.272995,
       "tp1_price": 168.136609,
       "tp2_price": 188.089518,
@@ -1204,8 +1204,41 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.08,
-      "unrealized_pnl": -3.19
+      "unrealized_r": -0.13,
+      "unrealized_pnl": -5.3
+    },
+    {
+      "opened_at": "15.12.2026 01:21",
+      "portfolio": "SWING",
+      "market": "CRYPTO",
+      "engine_name": "Kripto Swing (✅ 1D Kapanış)",
+      "symbol": "SPCXBUSDT",
+      "direction": "LONG",
+      "score": 60,
+      "entry_price": 146.23,
+      "current_price": 146.23,
+      "stop_loss": 134.617781,
+      "tp1_price": 167.131995,
+      "tp2_price": 186.872767,
+      "pos_size": 493.57,
+      "qty": 3.375299,
+      "entry_bar_ts": 1797206400000,
+      "setup_tag": "✅ 1D Kapanış • MA Sıkışma Patlaması",
+      "exit_rules": {
+        "mode": "SWING_V25_45G",
+        "init_risk": 11.612219171430272,
+        "tp1_r": 1.8,
+        "tp2_r": 3.5,
+        "tp1_weight": 0.35,
+        "cost_r": 0.018889154326302934,
+        "max_bars": 270,
+        "dead_bars": 72,
+        "cooldown_hours": 120,
+        "close_stop": false
+      },
+      "status_note": "YENİ AÇILDI",
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
     }
   ],
   "closed_trades": [
@@ -2197,7 +2230,8 @@
     "BIST|Spot Long Dipten Topla|SOKM": 1797229800000,
     "BIST|Spot Long Trend|BIMAS": 1797229800000,
     "SCALPER|1H • Short Dip Kırılımı|NEARUSDT": 1797246000000,
-    "SWING|Kripto Swing (⚡ 4H Tutunma)|SPCXBUSDT": 1797264000000
+    "SWING|Kripto Swing (⚡ 4H Tutunma)|SPCXBUSDT": 1797264000000,
+    "SWING|Kripto Swing (✅ 1D Kapanış)|SPCXBUSDT": 1797206400000
   },
-  "last_scan": "14.12.2026 23:13"
+  "last_scan": "15.12.2026 01:21"
 }
