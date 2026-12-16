@@ -386,10 +386,10 @@
       "currency": "$",
       "initial": 10000.0,
       "alloc_pct": 0.05,
-      "equity": 9871.37,
+      "equity": 9868.43,
       "peak_equity": 10000.0,
-      "max_dd_pct": 1.29,
-      "cum_r": -2.66,
+      "max_dd_pct": 1.32,
+      "cum_r": -6.71,
       "curve": [
         {
           "date": "26.11.2026 19:46",
@@ -425,6 +425,20 @@
           "ret_pct": -1.29,
           "cum_r": -2.66,
           "dd_pct": 1.29
+        },
+        {
+          "date": "16.12.2026 20:32",
+          "equity": 9869.93,
+          "ret_pct": -1.3,
+          "cum_r": -4.73,
+          "dd_pct": 1.3
+        },
+        {
+          "date": "16.12.2026 20:32",
+          "equity": 9868.43,
+          "ret_pct": -1.32,
+          "cum_r": -6.71,
+          "dd_pct": 1.32
         }
       ]
     }
@@ -711,72 +725,6 @@
       "status_note": "AÇIK",
       "unrealized_r": -0.13,
       "unrealized_pnl": -0.15
-    },
-    {
-      "opened_at": "05.12.2026 16:44",
-      "portfolio": "SWING",
-      "market": "CRYPTO",
-      "engine_name": "Kripto Swing (⚡ 4H Tutunma)",
-      "symbol": "BFUSDUSDT",
-      "direction": "LONG",
-      "score": 70,
-      "entry_price": 1.0001,
-      "current_price": 0.9995,
-      "stop_loss": 0.998697,
-      "tp1_price": 1.002625,
-      "tp2_price": 1.005009,
-      "pos_size": 494.95,
-      "qty": 494.90051,
-      "entry_bar_ts": 1796472000000,
-      "setup_tag": "⚡ 4H Tutunma • MA Sıkışma Patlaması",
-      "exit_rules": {
-        "mode": "SWING_V25_45G",
-        "init_risk": 0.0014026736292020484,
-        "tp1_r": 1.8,
-        "tp2_r": 3.5,
-        "tp1_weight": 0.35,
-        "cost_r": 1.0694932654101466,
-        "max_bars": 270,
-        "dead_bars": 72,
-        "cooldown_hours": 120,
-        "close_stop": false
-      },
-      "status_note": "AÇIK",
-      "unrealized_r": -0.43,
-      "unrealized_pnl": -0.3
-    },
-    {
-      "opened_at": "06.12.2026 00:54",
-      "portfolio": "SWING",
-      "market": "CRYPTO",
-      "engine_name": "Kripto Swing (✅ 1D Kapanış)",
-      "symbol": "BFUSDUSDT",
-      "direction": "LONG",
-      "score": 70,
-      "entry_price": 1.0003,
-      "current_price": 0.9995,
-      "stop_loss": 0.998769,
-      "tp1_price": 1.003056,
-      "tp2_price": 1.005659,
-      "pos_size": 494.95,
-      "qty": 494.80156,
-      "entry_bar_ts": 1796428800000,
-      "setup_tag": "✅ 1D Kapanış • MA Sıkışma Patlaması",
-      "exit_rules": {
-        "mode": "SWING_V25_45G",
-        "init_risk": 0.0015310540844716855,
-        "tp1_r": 1.8,
-        "tp2_r": 3.5,
-        "tp1_weight": 0.35,
-        "cost_r": 0.9800111016442336,
-        "max_bars": 270,
-        "dead_bars": 72,
-        "cooldown_hours": 120,
-        "close_stop": false
-      },
-      "status_note": "AÇIK",
-      "unrealized_r": -0.52,
-      "unrealized_pnl": -0.4
     },
     {
       "opened_at": "07.12.2026 09:24",
@@ -1134,7 +1082,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 147.01,
-      "current_price": 148.22,
+      "current_price": 148.73,
       "stop_loss": 135.272995,
       "tp1_price": 168.136609,
       "tp2_price": 188.089518,
@@ -1155,8 +1103,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.1,
-      "unrealized_pnl": 4.06
+      "unrealized_r": 0.15,
+      "unrealized_pnl": 5.77
     },
     {
       "opened_at": "15.12.2026 01:21",
@@ -1167,7 +1115,7 @@
       "direction": "LONG",
       "score": 60,
       "entry_price": 146.23,
-      "current_price": 148.22,
+      "current_price": 148.73,
       "stop_loss": 134.617781,
       "tp1_price": 167.131995,
       "tp2_price": 186.872767,
@@ -1188,8 +1136,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.17,
-      "unrealized_pnl": 6.72
+      "unrealized_r": 0.22,
+      "unrealized_pnl": 8.44
     },
     {
       "opened_at": "15.12.2026 13:26",
@@ -1231,7 +1179,7 @@
       "direction": "SHORT",
       "score": 100,
       "entry_price": 261.32,
-      "current_price": 266.18,
+      "current_price": 265.91,
       "stop_loss": 267.853,
       "tp1_price": 253.80705,
       "tp2_price": 244.3342,
@@ -1251,8 +1199,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.74,
-      "unrealized_pnl": -1.88
+      "unrealized_r": -0.7,
+      "unrealized_pnl": -1.77
     },
     {
       "opened_at": "16.12.2026 00:59",
@@ -2338,6 +2286,42 @@
       "pnl_money": 50.04,
       "exit_reason": "TP1+BE",
       "equity_after": 93300.51
+    },
+    {
+      "closed_at": "16.12.2026 20:32",
+      "opened_at": "05.12.2026 16:44",
+      "portfolio": "SWING",
+      "engine": "Kripto Swing (⚡ 4H Tutunma)",
+      "symbol": "BFUSDUSDT",
+      "direction": "LONG",
+      "score": 70,
+      "entry_price": 1.0001,
+      "exit_price": 0.998697,
+      "stop_loss": 0.998697,
+      "stop_pct": 0.14,
+      "pos_size": 494.95,
+      "r_val": -2.07,
+      "pnl_money": -1.44,
+      "exit_reason": "STOP",
+      "equity_after": 9869.93
+    },
+    {
+      "closed_at": "16.12.2026 20:32",
+      "opened_at": "06.12.2026 00:54",
+      "portfolio": "SWING",
+      "engine": "Kripto Swing (✅ 1D Kapanış)",
+      "symbol": "BFUSDUSDT",
+      "direction": "LONG",
+      "score": 70,
+      "entry_price": 1.0003,
+      "exit_price": 0.998769,
+      "stop_loss": 0.998769,
+      "stop_pct": 0.15,
+      "pos_size": 494.95,
+      "r_val": -1.98,
+      "pnl_money": -1.5,
+      "exit_reason": "STOP",
+      "equity_after": 9868.43
     }
   ],
   "cooldowns": {
@@ -2418,5 +2402,5 @@
     "SCALPER|1H • Short Trend Takip|TAOUSDT": 1797422400000,
     "SCALPER|1H • Short Trend Takip|AMDBUSDT": 1797429600000
   },
-  "last_scan": "16.12.2026 19:32"
+  "last_scan": "16.12.2026 20:32"
 }
