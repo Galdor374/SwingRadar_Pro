@@ -1264,7 +1264,7 @@
       "direction": "SHORT",
       "score": 62,
       "entry_price": 0.000354,
-      "current_price": 0.000349,
+      "current_price": 0.000366,
       "stop_loss": 0.000371,
       "tp1_price": 0.000328,
       "tp2_price": 0.0003,
@@ -1284,8 +1284,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.29,
-      "unrealized_pnl": 1.42
+      "unrealized_r": -0.69,
+      "unrealized_pnl": -3.36
     },
     {
       "opened_at": "17.12.2026 10:37",
@@ -1411,6 +1411,70 @@
       },
       "status_note": "TP1 ALINDI • AÇIK",
       "unrealized_r": 0.97,
+      "unrealized_pnl": 0.0
+    },
+    {
+      "opened_at": "17.12.2026 19:37",
+      "portfolio": "SCALPER",
+      "market": "CRYPTO",
+      "engine_name": "1H • Short Trend Takip",
+      "symbol": "PLUMEUSDT",
+      "direction": "SHORT",
+      "score": 76,
+      "entry_price": 0.00807,
+      "current_price": 0.00807,
+      "stop_loss": 0.008329,
+      "tp1_price": 0.007682,
+      "tp2_price": 0.007242,
+      "pos_size": 100.84,
+      "qty": 12495.662949,
+      "entry_bar_ts": 1797530400000,
+      "setup_tag": "H4_TEPE • Δ -5.2%",
+      "exit_rules": {
+        "mode": "SCALPER_PAKET_D",
+        "init_risk": 0.0002587585693908396,
+        "tp1_r": 1.5,
+        "tp2_r": 3.2,
+        "tp1_weight": 0.35,
+        "cost_r": 0.046781059380940196,
+        "max_bars": 48,
+        "cooldown_hours": 48,
+        "close_stop": true
+      },
+      "status_note": "YENİ AÇILDI",
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
+    },
+    {
+      "opened_at": "17.12.2026 19:37",
+      "portfolio": "SCALPER",
+      "market": "CRYPTO",
+      "engine_name": "1H • Long Zirve Kırılımı",
+      "symbol": "SENTUSDT",
+      "direction": "LONG",
+      "score": 60,
+      "entry_price": 0.0281,
+      "current_price": 0.0281,
+      "stop_loss": 0.02678,
+      "tp1_price": 0.030081,
+      "tp2_price": 0.032325,
+      "pos_size": 100.84,
+      "qty": 3588.6121,
+      "entry_bar_ts": 1797530400000,
+      "setup_tag": "ABS90 • Δ +5.0%",
+      "exit_rules": {
+        "mode": "SCALPER_PAKET_D",
+        "init_risk": 0.0013204461254609362,
+        "tp1_r": 1.5,
+        "tp2_r": 3.2,
+        "tp1_weight": 0.35,
+        "cost_r": 0.03192102970902084,
+        "max_bars": 48,
+        "cooldown_hours": 48,
+        "close_stop": true
+      },
+      "status_note": "YENİ AÇILDI",
+      "unrealized_r": 0.0,
       "unrealized_pnl": 0.0
     }
   ],
@@ -2476,7 +2540,7 @@
     "SCALPER|1H • Short Trend Takip|GRAMUSDT": 1795788000000,
     "SCALPER|1H • Short Trend Takip|KAVAUSDT": 1795795200000,
     "SCALPER|1H • Short Trend Takip|XRPUSDT": 1795921200000,
-    "SCALPER|1H • Long Zirve Kırılımı|SENTUSDT": 1795950000000,
+    "SCALPER|1H • Long Zirve Kırılımı|SENTUSDT": 1797530400000,
     "SCALPER|1H • Short Trend Takip|AAVEUSDT": 1795978800000,
     "SCALPER|1H • Short Trend Takip|INJUSDT": 1796011200000,
     "BIST|Spot Long Dipten Topla|AKBNK": 1796797800000,
@@ -2540,7 +2604,8 @@
     "SCALPER|1H • Short Zirve Dönüşü|VTHOUSDT": 1797472800000,
     "BIST|Spot Long Dipten Topla|GUBRF": 1797489000000,
     "SCALPER|1H • Short Trend Takip|TSLABUSDT": 1797512400000,
-    "SCALPER|1H • Short Zirve Dönüşü|PEPEUSDT": 1797512400000
+    "SCALPER|1H • Short Zirve Dönüşü|PEPEUSDT": 1797512400000,
+    "SCALPER|1H • Short Trend Takip|PLUMEUSDT": 1797530400000
   },
-  "last_scan": "17.12.2026 18:33"
+  "last_scan": "17.12.2026 19:37"
 }
