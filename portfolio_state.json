@@ -723,7 +723,7 @@
       "direction": "LONG",
       "score": 60,
       "entry_price": 1.0005,
-      "current_price": 1.00118,
+      "current_price": 1.00111,
       "stop_loss": 0.997977,
       "tp1_price": 1.005042,
       "tp2_price": 1.009332,
@@ -744,8 +744,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.27,
-      "unrealized_pnl": 0.34
+      "unrealized_r": 0.24,
+      "unrealized_pnl": 0.3
     },
     {
       "opened_at": "08.12.2026 00:59",
@@ -756,7 +756,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 1.0005,
-      "current_price": 1.00118,
+      "current_price": 1.00111,
       "stop_loss": 0.998065,
       "tp1_price": 1.004882,
       "tp2_price": 1.009021,
@@ -777,8 +777,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.28,
-      "unrealized_pnl": 0.34
+      "unrealized_r": 0.25,
+      "unrealized_pnl": 0.3
     },
     {
       "opened_at": "08.12.2026 10:58",
@@ -1070,7 +1070,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 147.01,
-      "current_price": 151.21,
+      "current_price": 151.16,
       "stop_loss": 135.272995,
       "tp1_price": 168.136609,
       "tp2_price": 188.089518,
@@ -1091,8 +1091,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.36,
-      "unrealized_pnl": 14.1
+      "unrealized_r": 0.35,
+      "unrealized_pnl": 13.93
     },
     {
       "opened_at": "15.12.2026 01:21",
@@ -1103,7 +1103,7 @@
       "direction": "LONG",
       "score": 60,
       "entry_price": 146.23,
-      "current_price": 151.21,
+      "current_price": 151.16,
       "stop_loss": 134.617781,
       "tp1_price": 167.131995,
       "tp2_price": 186.872767,
@@ -1124,8 +1124,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.43,
-      "unrealized_pnl": 16.81
+      "unrealized_r": 0.42,
+      "unrealized_pnl": 16.64
     },
     {
       "opened_at": "15.12.2026 13:26",
@@ -1410,7 +1410,7 @@
         "close_stop": true
       },
       "status_note": "TP1 ALINDI • AÇIK",
-      "unrealized_r": 1.24,
+      "unrealized_r": 1.46,
       "unrealized_pnl": 0.0
     },
     {
@@ -2607,5 +2607,5 @@
     "SCALPER|1H • Short Zirve Dönüşü|PEPEUSDT": 1797512400000,
     "SCALPER|1H • Short Trend Takip|PLUMEUSDT": 1797530400000
   },
-  "last_scan": "17.12.2026 22:28"
+  "last_scan": "17.12.2026 23:27"
 }
