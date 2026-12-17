@@ -749,7 +749,7 @@
       "direction": "LONG",
       "score": 60,
       "entry_price": 1.0005,
-      "current_price": 1.00114,
+      "current_price": 1.00121,
       "stop_loss": 0.997977,
       "tp1_price": 1.005042,
       "tp2_price": 1.009332,
@@ -770,8 +770,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.25,
-      "unrealized_pnl": 0.32
+      "unrealized_r": 0.28,
+      "unrealized_pnl": 0.35
     },
     {
       "opened_at": "08.12.2026 00:59",
@@ -782,7 +782,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 1.0005,
-      "current_price": 1.00114,
+      "current_price": 1.00121,
       "stop_loss": 0.998065,
       "tp1_price": 1.004882,
       "tp2_price": 1.009021,
@@ -803,8 +803,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.26,
-      "unrealized_pnl": 0.32
+      "unrealized_r": 0.29,
+      "unrealized_pnl": 0.35
     },
     {
       "opened_at": "08.12.2026 10:58",
@@ -1096,7 +1096,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 147.01,
-      "current_price": 148.4,
+      "current_price": 148.54,
       "stop_loss": 135.272995,
       "tp1_price": 168.136609,
       "tp2_price": 188.089518,
@@ -1117,8 +1117,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.12,
-      "unrealized_pnl": 4.67
+      "unrealized_r": 0.13,
+      "unrealized_pnl": 5.14
     },
     {
       "opened_at": "15.12.2026 01:21",
@@ -1129,7 +1129,7 @@
       "direction": "LONG",
       "score": 60,
       "entry_price": 146.23,
-      "current_price": 148.4,
+      "current_price": 148.54,
       "stop_loss": 134.617781,
       "tp1_price": 167.131995,
       "tp2_price": 186.872767,
@@ -1150,8 +1150,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.19,
-      "unrealized_pnl": 7.32
+      "unrealized_r": 0.2,
+      "unrealized_pnl": 7.8
     },
     {
       "opened_at": "15.12.2026 13:26",
@@ -2421,5 +2421,5 @@
     "SCALPER|1H • Short Trend Takip|AMDBUSDT": 1797429600000,
     "SCALPER|1H • Short Zirve Dönüşü|VTHOUSDT": 1797472800000
   },
-  "last_scan": "17.12.2026 05:37"
+  "last_scan": "17.12.2026 06:46"
 }
