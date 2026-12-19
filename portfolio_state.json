@@ -1398,7 +1398,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 1.0014,
-      "current_price": 1.0006,
+      "current_price": 1.0007,
       "stop_loss": 0.998901,
       "tp1_price": 1.005899,
       "tp2_price": 1.010148,
@@ -1419,8 +1419,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.32,
-      "unrealized_pnl": -0.39
+      "unrealized_r": -0.28,
+      "unrealized_pnl": -0.34
     },
     {
       "opened_at": "18.12.2026 00:42",
@@ -1527,7 +1527,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 389.29,
-      "current_price": 393.6,
+      "current_price": 393.73,
       "stop_loss": 360.736618,
       "tp1_price": 440.686087,
       "tp2_price": 489.226837,
@@ -1548,8 +1548,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.15,
-      "unrealized_pnl": 5.46
+      "unrealized_r": 0.16,
+      "unrealized_pnl": 5.63
     },
     {
       "opened_at": "19.12.2026 02:37",
@@ -1593,7 +1593,7 @@
       "direction": "SHORT",
       "score": 69,
       "entry_price": 678.7,
-      "current_price": 672.2,
+      "current_price": 678.4,
       "stop_loss": 701.308557,
       "tp1_price": 644.787164,
       "tp2_price": 606.352617,
@@ -1613,8 +1613,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.29,
-      "unrealized_pnl": 0.97
+      "unrealized_r": 0.01,
+      "unrealized_pnl": 0.04
     },
     {
       "opened_at": "19.12.2026 08:32",
@@ -1625,7 +1625,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 392.65,
-      "current_price": 393.6,
+      "current_price": 393.73,
       "stop_loss": 363.31886,
       "tp1_price": 445.446053,
       "tp2_price": 495.308991,
@@ -1646,8 +1646,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.03,
-      "unrealized_pnl": 1.19
+      "unrealized_r": 0.04,
+      "unrealized_pnl": 1.36
     },
     {
       "opened_at": "19.12.2026 08:32",
@@ -2963,5 +2963,5 @@
     "SWING|Kripto Swing (✅ 1D Kapanış)|TSLABUSDT": 1797552000000,
     "SWING|Kripto Swing (⚡ 4H Tutunma)|KERNELUSDT": 1797652800000
   },
-  "last_scan": "19.12.2026 18:29"
+  "last_scan": "19.12.2026 19:29"
 }
