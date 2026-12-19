@@ -1046,7 +1046,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 147.01,
-      "current_price": 156.61,
+      "current_price": 156.5,
       "stop_loss": 135.272995,
       "tp1_price": 168.136609,
       "tp2_price": 188.089518,
@@ -1067,8 +1067,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.82,
-      "unrealized_pnl": 32.23
+      "unrealized_r": 0.81,
+      "unrealized_pnl": 31.86
     },
     {
       "opened_at": "15.12.2026 01:21",
@@ -1079,7 +1079,7 @@
       "direction": "LONG",
       "score": 60,
       "entry_price": 146.23,
-      "current_price": 156.61,
+      "current_price": 156.5,
       "stop_loss": 134.617781,
       "tp1_price": 167.131995,
       "tp2_price": 186.872767,
@@ -1100,8 +1100,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.89,
-      "unrealized_pnl": 35.04
+      "unrealized_r": 0.88,
+      "unrealized_pnl": 34.66
     },
     {
       "opened_at": "15.12.2026 13:26",
@@ -1527,7 +1527,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 389.29,
-      "current_price": 393.73,
+      "current_price": 393.62,
       "stop_loss": 360.736618,
       "tp1_price": 440.686087,
       "tp2_price": 489.226837,
@@ -1548,8 +1548,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.16,
-      "unrealized_pnl": 5.63
+      "unrealized_r": 0.15,
+      "unrealized_pnl": 5.49
     },
     {
       "opened_at": "19.12.2026 02:37",
@@ -1593,7 +1593,7 @@
       "direction": "SHORT",
       "score": 69,
       "entry_price": 678.7,
-      "current_price": 678.4,
+      "current_price": 672.0,
       "stop_loss": 701.308557,
       "tp1_price": 644.787164,
       "tp2_price": 606.352617,
@@ -1613,8 +1613,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.01,
-      "unrealized_pnl": 0.04
+      "unrealized_r": 0.3,
+      "unrealized_pnl": 1.0
     },
     {
       "opened_at": "19.12.2026 08:32",
@@ -1625,7 +1625,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 392.65,
-      "current_price": 393.73,
+      "current_price": 393.62,
       "stop_loss": 363.31886,
       "tp1_price": 445.446053,
       "tp2_price": 495.308991,
@@ -1646,8 +1646,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.04,
-      "unrealized_pnl": 1.36
+      "unrealized_r": 0.03,
+      "unrealized_pnl": 1.22
     },
     {
       "opened_at": "19.12.2026 08:32",
@@ -1658,7 +1658,7 @@
       "direction": "LONG",
       "score": 60,
       "entry_price": 0.0451,
-      "current_price": 0.0453,
+      "current_price": 0.046,
       "stop_loss": 0.039914,
       "tp1_price": 0.054436,
       "tp2_price": 0.063253,
@@ -1679,8 +1679,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.04,
-      "unrealized_pnl": 2.19
+      "unrealized_r": 0.17,
+      "unrealized_pnl": 9.84
     },
     {
       "opened_at": "19.12.2026 16:28",
@@ -1714,6 +1714,38 @@
       "status_note": "AÇIK",
       "unrealized_r": -0.07,
       "unrealized_pnl": -0.05
+    },
+    {
+      "opened_at": "19.12.2026 20:27",
+      "portfolio": "SCALPER",
+      "market": "CRYPTO",
+      "engine_name": "1H • Short Zirve Dönüşü",
+      "symbol": "MUBARAKUSDT",
+      "direction": "SHORT",
+      "score": 62,
+      "entry_price": 0.02853,
+      "current_price": 0.02853,
+      "stop_loss": 0.02971,
+      "tp1_price": 0.026761,
+      "tp2_price": 0.024755,
+      "pos_size": 100.82,
+      "qty": 3533.824045,
+      "entry_bar_ts": 1797706800000,
+      "setup_tag": "D120 • Δ -7.4%",
+      "exit_rules": {
+        "mode": "SCALPER_PAKET_D",
+        "init_risk": 0.0011795496338267326,
+        "tp1_r": 1.5,
+        "tp2_r": 3.2,
+        "tp1_weight": 0.35,
+        "cost_r": 0.03628079630796297,
+        "max_bars": 48,
+        "cooldown_hours": 48,
+        "close_stop": true
+      },
+      "status_note": "YENİ AÇILDI",
+      "unrealized_r": 0.0,
+      "unrealized_pnl": 0.0
     }
   ],
   "closed_trades": [
@@ -2961,7 +2993,8 @@
     "SCALPER|1H • Short Dip Kırılımı|PROMUSDT": 1797645600000,
     "SCALPER|1H • Short Trend Takip|ZECUSDT": 1797645600000,
     "SWING|Kripto Swing (✅ 1D Kapanış)|TSLABUSDT": 1797552000000,
-    "SWING|Kripto Swing (⚡ 4H Tutunma)|KERNELUSDT": 1797652800000
+    "SWING|Kripto Swing (⚡ 4H Tutunma)|KERNELUSDT": 1797652800000,
+    "SCALPER|1H • Short Zirve Dönüşü|MUBARAKUSDT": 1797706800000
   },
-  "last_scan": "19.12.2026 19:29"
+  "last_scan": "19.12.2026 20:27"
 }
