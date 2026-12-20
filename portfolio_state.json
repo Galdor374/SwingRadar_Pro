@@ -122,10 +122,10 @@
       "currency": "$",
       "initial": 10000.0,
       "alloc_pct": 0.01,
-      "equity": 10082.13,
+      "equity": 10078.52,
       "peak_equity": 10090.52,
       "max_dd_pct": 0.29,
-      "cum_r": 20.37,
+      "cum_r": 19.29,
       "curve": [
         {
           "date": "26.11.2026 19:46",
@@ -420,6 +420,13 @@
           "ret_pct": 0.82,
           "cum_r": 20.37,
           "dd_pct": 0.08
+        },
+        {
+          "date": "20.12.2026 14:42",
+          "equity": 10078.52,
+          "ret_pct": 0.79,
+          "cum_r": 19.29,
+          "dd_pct": 0.12
         }
       ]
     },
@@ -1046,7 +1053,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 147.01,
-      "current_price": 155.9,
+      "current_price": 155.15,
       "stop_loss": 135.272995,
       "tp1_price": 168.136609,
       "tp2_price": 188.089518,
@@ -1067,8 +1074,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.76,
-      "unrealized_pnl": 29.85
+      "unrealized_r": 0.69,
+      "unrealized_pnl": 27.33
     },
     {
       "opened_at": "15.12.2026 01:21",
@@ -1079,7 +1086,7 @@
       "direction": "LONG",
       "score": 60,
       "entry_price": 146.23,
-      "current_price": 155.9,
+      "current_price": 155.15,
       "stop_loss": 134.617781,
       "tp1_price": 167.131995,
       "tp2_price": 186.872767,
@@ -1100,8 +1107,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.83,
-      "unrealized_pnl": 32.64
+      "unrealized_r": 0.77,
+      "unrealized_pnl": 30.11
     },
     {
       "opened_at": "15.12.2026 13:26",
@@ -1431,7 +1438,7 @@
       "direction": "SHORT",
       "score": 63,
       "entry_price": 0.9995,
-      "current_price": 0.9995,
+      "current_price": 0.9996,
       "stop_loss": 1.000914,
       "tp1_price": 0.996955,
       "tp2_price": 0.994552,
@@ -1452,8 +1459,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.0,
-      "unrealized_pnl": 0.0
+      "unrealized_r": -0.07,
+      "unrealized_pnl": -0.05
     },
     {
       "opened_at": "18.12.2026 03:39",
@@ -1585,38 +1592,6 @@
       "unrealized_pnl": 3.55
     },
     {
-      "opened_at": "19.12.2026 03:33",
-      "portfolio": "SCALPER",
-      "market": "CRYPTO",
-      "engine_name": "1H • Short Trend Takip",
-      "symbol": "ZECUSDT",
-      "direction": "SHORT",
-      "score": 69,
-      "entry_price": 678.7,
-      "current_price": 687.4,
-      "stop_loss": 701.308557,
-      "tp1_price": 644.787164,
-      "tp2_price": 606.352617,
-      "pos_size": 100.81,
-      "qty": 0.148534,
-      "entry_bar_ts": 1797645600000,
-      "setup_tag": "H4_TEPE • Δ -7.9%",
-      "exit_rules": {
-        "mode": "SCALPER_PAKET_D",
-        "init_risk": 22.608557233006422,
-        "tp1_r": 1.5,
-        "tp2_r": 3.2,
-        "tp1_weight": 0.35,
-        "cost_r": 0.045029410302827304,
-        "max_bars": 48,
-        "cooldown_hours": 48,
-        "close_stop": true
-      },
-      "status_note": "AÇIK",
-      "unrealized_r": -0.38,
-      "unrealized_pnl": -1.29
-    },
-    {
       "opened_at": "19.12.2026 08:32",
       "portfolio": "SWING",
       "market": "CRYPTO",
@@ -1658,7 +1633,7 @@
       "direction": "LONG",
       "score": 60,
       "entry_price": 0.0451,
-      "current_price": 0.0486,
+      "current_price": 0.0478,
       "stop_loss": 0.039914,
       "tp1_price": 0.054436,
       "tp2_price": 0.063253,
@@ -1679,8 +1654,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.67,
-      "unrealized_pnl": 38.28
+      "unrealized_r": 0.52,
+      "unrealized_pnl": 29.53
     },
     {
       "opened_at": "19.12.2026 16:28",
@@ -1691,7 +1666,7 @@
       "direction": "SHORT",
       "score": 63,
       "entry_price": 0.9995,
-      "current_price": 0.9995,
+      "current_price": 0.9996,
       "stop_loss": 1.000927,
       "tp1_price": 0.996932,
       "tp2_price": 0.994506,
@@ -1712,8 +1687,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.0,
-      "unrealized_pnl": 0.0
+      "unrealized_r": -0.07,
+      "unrealized_pnl": -0.05
     },
     {
       "opened_at": "19.12.2026 20:27",
@@ -1756,7 +1731,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 0.0469,
-      "current_price": 0.0486,
+      "current_price": 0.0478,
       "stop_loss": 0.041506,
       "tp1_price": 0.056608,
       "tp2_price": 0.065777,
@@ -1777,8 +1752,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.32,
-      "unrealized_pnl": 17.88
+      "unrealized_r": 0.17,
+      "unrealized_pnl": 9.47
     },
     {
       "opened_at": "20.12.2026 04:32",
@@ -1789,7 +1764,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 0.01164,
-      "current_price": 0.01235,
+      "current_price": 0.01248,
       "stop_loss": 0.010301,
       "tp1_price": 0.014049,
       "tp2_price": 0.016325,
@@ -1810,8 +1785,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.53,
-      "unrealized_pnl": 30.1
+      "unrealized_r": 0.63,
+      "unrealized_pnl": 35.61
     },
     {
       "opened_at": "20.12.2026 05:29",
@@ -2999,6 +2974,24 @@
       "pnl_money": 1.46,
       "exit_reason": "TP1+BE",
       "equity_after": 10082.13
+    },
+    {
+      "closed_at": "20.12.2026 14:42",
+      "opened_at": "19.12.2026 03:33",
+      "portfolio": "SCALPER",
+      "engine": "1H • Short Trend Takip",
+      "symbol": "ZECUSDT",
+      "direction": "SHORT",
+      "score": 69,
+      "entry_price": 678.7,
+      "exit_price": 702.0,
+      "stop_loss": 701.308557,
+      "stop_pct": 3.33,
+      "pos_size": 100.81,
+      "r_val": -1.08,
+      "pnl_money": -3.61,
+      "exit_reason": "KAPANIŞ STOPU",
+      "equity_after": 10078.52
     }
   ],
   "cooldowns": {
@@ -3098,5 +3091,5 @@
     "SWING|Kripto Swing (✅ 1D Kapanış)|USUALUSDT": 1797638400000,
     "SWING|Kripto Swing (✅ 1D Kapanış)|USDSUSDT": 1797638400000
   },
-  "last_scan": "20.12.2026 13:46"
+  "last_scan": "20.12.2026 14:42"
 }
