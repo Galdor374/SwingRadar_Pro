@@ -143,10 +143,10 @@
       "currency": "$",
       "initial": 10000.0,
       "alloc_pct": 0.01,
-      "equity": 10067.58,
+      "equity": 10070.6,
       "peak_equity": 10090.52,
       "max_dd_pct": 0.29,
-      "cum_r": 15.98,
+      "cum_r": 16.77,
       "curve": [
         {
           "date": "26.11.2026 19:46",
@@ -532,6 +532,13 @@
           "ret_pct": 0.68,
           "cum_r": 15.98,
           "dd_pct": 0.23
+        },
+        {
+          "date": "25.12.2026 16:37",
+          "equity": 10070.6,
+          "ret_pct": 0.71,
+          "cum_r": 16.77,
+          "dd_pct": 0.2
         }
       ]
     },
@@ -1078,7 +1085,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 147.01,
-      "current_price": 154.05,
+      "current_price": 154.26,
       "stop_loss": 135.272995,
       "tp1_price": 168.136609,
       "tp2_price": 188.089518,
@@ -1099,8 +1106,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.6,
-      "unrealized_pnl": 23.64
+      "unrealized_r": 0.62,
+      "unrealized_pnl": 24.34
     },
     {
       "opened_at": "15.12.2026 01:21",
@@ -1111,7 +1118,7 @@
       "direction": "LONG",
       "score": 60,
       "entry_price": 146.23,
-      "current_price": 154.05,
+      "current_price": 154.26,
       "stop_loss": 134.617781,
       "tp1_price": 167.131995,
       "tp2_price": 186.872767,
@@ -1132,8 +1139,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.67,
-      "unrealized_pnl": 26.39
+      "unrealized_r": 0.69,
+      "unrealized_pnl": 27.1
     },
     {
       "opened_at": "15.12.2026 13:26",
@@ -1175,7 +1182,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 1.0013,
-      "current_price": 1.0005,
+      "current_price": 1.0003,
       "stop_loss": 0.999174,
       "tp1_price": 1.005127,
       "tp2_price": 1.008742,
@@ -1196,8 +1203,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.38,
-      "unrealized_pnl": -0.39
+      "unrealized_r": -0.47,
+      "unrealized_pnl": -0.49
     },
     {
       "opened_at": "16.12.2026 15:35",
@@ -1431,7 +1438,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 389.29,
-      "current_price": 390.77,
+      "current_price": 391.39,
       "stop_loss": 360.736618,
       "tp1_price": 440.686087,
       "tp2_price": 489.226837,
@@ -1452,8 +1459,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.05,
-      "unrealized_pnl": 1.88
+      "unrealized_r": 0.07,
+      "unrealized_pnl": 2.66
     },
     {
       "opened_at": "19.12.2026 02:37",
@@ -1497,7 +1504,7 @@
       "direction": "LONG",
       "score": 63,
       "entry_price": 392.65,
-      "current_price": 390.77,
+      "current_price": 391.39,
       "stop_loss": 363.31886,
       "tp1_price": 445.446053,
       "tp2_price": 495.308991,
@@ -1518,8 +1525,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.06,
-      "unrealized_pnl": -2.36
+      "unrealized_r": -0.04,
+      "unrealized_pnl": -1.58
     },
     {
       "opened_at": "19.12.2026 08:32",
@@ -1686,38 +1693,6 @@
       "unrealized_pnl": 4.6
     },
     {
-      "opened_at": "23.12.2026 16:41",
-      "portfolio": "SCALPER",
-      "market": "CRYPTO",
-      "engine_name": "1H • Long Dipten Dönüş",
-      "symbol": "WLDUSDT",
-      "direction": "LONG",
-      "score": 62,
-      "entry_price": 0.252,
-      "current_price": 0.2573,
-      "stop_loss": 0.242485,
-      "tp1_price": 0.266273,
-      "tp2_price": 0.282448,
-      "pos_size": 100.77,
-      "qty": 399.880952,
-      "entry_bar_ts": 1798038000000,
-      "setup_tag": "R8 D60 • Δ +5.8%",
-      "exit_rules": {
-        "mode": "SCALPER_PAKET_D",
-        "init_risk": 0.009515000000000023,
-        "tp1_r": 1.5,
-        "tp2_r": 3.2,
-        "tp1_weight": 0.35,
-        "cost_r": 0.03972674724119801,
-        "max_bars": 48,
-        "cooldown_hours": 48,
-        "close_stop": true
-      },
-      "status_note": "TP1 ALINDI • AÇIK",
-      "unrealized_r": 0.89,
-      "unrealized_pnl": 3.38
-    },
-    {
       "opened_at": "23.12.2026 20:31",
       "portfolio": "SWING",
       "market": "CRYPTO",
@@ -1726,7 +1701,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 1.00055,
-      "current_price": 1.00041,
+      "current_price": 1.00044,
       "stop_loss": 0.998558,
       "tp1_price": 1.004136,
       "tp2_price": 1.007523,
@@ -1747,8 +1722,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.07,
-      "unrealized_pnl": -0.07
+      "unrealized_r": -0.06,
+      "unrealized_pnl": -0.05
     },
     {
       "opened_at": "24.12.2026 02:44",
@@ -1791,7 +1766,7 @@
       "direction": "LONG",
       "score": 70,
       "entry_price": 1.00075,
-      "current_price": 1.00041,
+      "current_price": 1.00044,
       "stop_loss": 0.998656,
       "tp1_price": 1.00452,
       "tp2_price": 1.008081,
@@ -1812,8 +1787,8 @@
         "close_stop": false
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.16,
-      "unrealized_pnl": -0.17
+      "unrealized_r": -0.15,
+      "unrealized_pnl": -0.15
     },
     {
       "opened_at": "24.12.2026 08:50",
@@ -3450,6 +3425,24 @@
       "pnl_money": -3.61,
       "exit_reason": "VADE SONU",
       "equity_after": 10067.58
+    },
+    {
+      "closed_at": "25.12.2026 16:37",
+      "opened_at": "23.12.2026 16:41",
+      "portfolio": "SCALPER",
+      "engine": "1H • Long Dipten Dönüş",
+      "symbol": "WLDUSDT",
+      "direction": "LONG",
+      "score": 62,
+      "entry_price": 0.252,
+      "exit_price": 0.2565,
+      "stop_loss": 0.242485,
+      "stop_pct": 3.78,
+      "pos_size": 100.77,
+      "r_val": 0.79,
+      "pnl_money": 3.02,
+      "exit_reason": "VADE SONU",
+      "equity_after": 10070.6
     }
   ],
   "cooldowns": {
@@ -3563,5 +3556,5 @@
     "SWING|Kripto Swing (⚡ 4H Tutunma)|XUSDUSDT": 1798113600000,
     "SCALPER|1H • Short Dip Kırılımı|SOXSBUSDT": 1798149600000
   },
-  "last_scan": "25.12.2026 15:37"
+  "last_scan": "25.12.2026 16:37"
 }
