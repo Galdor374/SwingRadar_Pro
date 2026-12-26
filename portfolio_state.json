@@ -143,10 +143,10 @@
       "currency": "$",
       "initial": 10000.0,
       "alloc_pct": 0.01,
-      "equity": 10070.6,
+      "equity": 10064.19,
       "peak_equity": 10090.52,
       "max_dd_pct": 0.29,
-      "cum_r": 16.77,
+      "cum_r": 15.47,
       "curve": [
         {
           "date": "26.11.2026 19:46",
@@ -539,6 +539,13 @@
           "ret_pct": 0.71,
           "cum_r": 16.77,
           "dd_pct": 0.2
+        },
+        {
+          "date": "26.12.2026 01:50",
+          "equity": 10064.19,
+          "ret_pct": 0.64,
+          "cum_r": 15.47,
+          "dd_pct": 0.26
         }
       ]
     },
@@ -1726,38 +1733,6 @@
       "unrealized_pnl": 0.02
     },
     {
-      "opened_at": "24.12.2026 02:44",
-      "portfolio": "SCALPER",
-      "market": "CRYPTO",
-      "engine_name": "1H • Long Zirve Kırılımı",
-      "symbol": "MMTUSDT",
-      "direction": "LONG",
-      "score": 66,
-      "entry_price": 0.1578,
-      "current_price": 0.1502,
-      "stop_loss": 0.150083,
-      "tp1_price": 0.169376,
-      "tp2_price": 0.182496,
-      "pos_size": 100.77,
-      "qty": 638.593156,
-      "entry_bar_ts": 1798074000000,
-      "setup_tag": "D120 • Δ +1.1%",
-      "exit_rules": {
-        "mode": "SCALPER_PAKET_D",
-        "init_risk": 0.007717466699609543,
-        "tp1_r": 1.5,
-        "tp2_r": 3.2,
-        "tp1_weight": 0.35,
-        "cost_r": 0.030670686277399238,
-        "max_bars": 48,
-        "cooldown_hours": 48,
-        "close_stop": true
-      },
-      "status_note": "AÇIK",
-      "unrealized_r": -0.98,
-      "unrealized_pnl": -4.85
-    },
-    {
       "opened_at": "24.12.2026 04:47",
       "portfolio": "SWING",
       "market": "CRYPTO",
@@ -1957,7 +1932,7 @@
       "direction": "LONG",
       "score": 62,
       "entry_price": 804.6,
-      "current_price": 813.1,
+      "current_price": 817.95,
       "stop_loss": 779.434779,
       "tp1_price": 842.347832,
       "tp2_price": 885.128709,
@@ -1977,8 +1952,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": 0.34,
-      "unrealized_pnl": 1.06
+      "unrealized_r": 0.53,
+      "unrealized_pnl": 1.67
     },
     {
       "opened_at": "25.12.2026 23:28",
@@ -1989,7 +1964,7 @@
       "direction": "SHORT",
       "score": 62,
       "entry_price": 0.0698,
-      "current_price": 0.0726,
+      "current_price": 0.07029,
       "stop_loss": 0.072652,
       "tp1_price": 0.065521,
       "tp2_price": 0.060672,
@@ -2009,8 +1984,8 @@
         "close_stop": true
       },
       "status_note": "AÇIK",
-      "unrealized_r": -0.98,
-      "unrealized_pnl": -4.04
+      "unrealized_r": -0.17,
+      "unrealized_pnl": -0.71
     }
   ],
   "closed_trades": [
@@ -3507,6 +3482,24 @@
       "pnl_money": 3.02,
       "exit_reason": "VADE SONU",
       "equity_after": 10070.6
+    },
+    {
+      "closed_at": "26.12.2026 01:50",
+      "opened_at": "24.12.2026 02:44",
+      "portfolio": "SCALPER",
+      "engine": "1H • Long Zirve Kırılımı",
+      "symbol": "MMTUSDT",
+      "direction": "LONG",
+      "score": 66,
+      "entry_price": 0.1578,
+      "exit_price": 0.148,
+      "stop_loss": 0.150083,
+      "stop_pct": 4.89,
+      "pos_size": 100.77,
+      "r_val": -1.3,
+      "pnl_money": -6.41,
+      "exit_reason": "KAPANIŞ STOPU",
+      "equity_after": 10064.19
     }
   ],
   "cooldowns": {
@@ -3622,5 +3615,5 @@
     "SCALPER|1H • Long Dipten Dönüş|ZECUSDT": 1798214400000,
     "SCALPER|1H • Short Zirve Dönüşü|BATUSDT": 1798236000000
   },
-  "last_scan": "26.12.2026 00:43"
+  "last_scan": "26.12.2026 01:50"
 }
